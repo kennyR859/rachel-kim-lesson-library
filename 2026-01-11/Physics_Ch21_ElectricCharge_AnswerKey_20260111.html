@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Chapter 21: Electric Charge - Answer Key</title>
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 10.5pt;
+            line-height: 1.4;
+            padding: 0.4in;
+            max-width: 8.5in;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #000;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .school-name { font-size: 13pt; font-weight: bold; letter-spacing: 2px; }
+        .subject-tag { font-size: 9pt; margin: 3px 0; }
+        h1 { font-size: 14pt; margin: 6px 0; }
+        .answer-key-badge {
+            display: inline-block;
+            border: 2px solid #000;
+            padding: 2px 12px;
+            font-weight: bold;
+            margin-top: 4px;
+            font-size: 10pt;
+        }
+        .info { display: flex; justify-content: space-between; margin-top: 8px; font-size: 9pt; }
+        .part-header {
+            font-size: 11pt; font-weight: bold;
+            margin: 15px 0 8px 0; padding: 4px 0;
+            border-bottom: 1px solid #000;
+            page-break-after: avoid;
+        }
+        .answer-block {
+            margin-bottom: 18px;
+            padding: 10px;
+            border: 1px solid #bbb;
+            page-break-inside: avoid;
+        }
+        .problem-header {
+            font-weight: bold;
+            font-size: 10.5pt;
+            margin-bottom: 6px;
+            padding-bottom: 4px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .problem-text {
+            margin: 8px 0;
+            padding: 8px;
+            background: #f9f9f9;
+            border-left: 3px solid #666;
+            font-size: 10pt;
+        }
+        .concept-tag {
+            display: inline-block;
+            background: #eee;
+            border: 1px solid #999;
+            padding: 2px 8px;
+            margin: 4px 4px 4px 0;
+            font-size: 9pt;
+            font-weight: bold;
+        }
+        .concept-explain {
+            margin: 8px 0;
+            padding: 6px 10px;
+            border: 1px solid #999;
+            font-size: 9.5pt;
+        }
+        .concept-explain strong { color: #333; }
+        .diagram-container { text-align: center; margin: 8px 0; }
+        .solution {
+            margin: 8px 0;
+            padding-left: 12px;
+            border-left: 2px solid #999;
+        }
+        .solution-step { margin: 4px 0; font-size: 10pt; }
+        .boxed-answer {
+            display: inline-block;
+            border: 2px solid #000;
+            padding: 2px 8px;
+            margin: 3px 0;
+            font-weight: bold;
+        }
+        .final-answer {
+            margin-top: 8px;
+            padding: 6px;
+            background: #f5f5f5;
+            border: 1px solid #000;
+        }
+        .footer {
+            text-align: center;
+            font-size: 8pt;
+            margin-top: 20px;
+            padding-top: 8px;
+            border-top: 1px solid #999;
+        }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { padding: 0.3in; }
+            .answer-block { page-break-inside: avoid; }
+            .part-header { page-break-after: avoid; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">AP PHYSICS C: Electricity &amp; Magnetism</div>
+        <h1>Chapter 21: Electric Charge &amp; Coulomb's Law</h1>
+        <div class="answer-key-badge">ANSWER KEY</div>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-01-11</span>
+        </div>
+    </div>
+
+    <div class="part-header">Part A: Conceptual Questions</div>
+
+    <!-- Q1 -->
+    <div class="answer-block">
+        <div class="problem-header">Q1. Spherical Shell Force Ranking</div>
+        <div class="problem-text">
+            Figure 21-12 shows three situations involving a charged particle and a uniformly charged spherical shell. The charges are given, and the radii of the shells are indicated. Rank the situations according to the magnitude of the force on the particle due to the presence of the shell, greatest first.
+        </div>
+        <div class="diagram-container">
+            <svg width="420" height="100" viewBox="0 0 420 100">
+                <circle cx="50" cy="50" r="30" fill="none" stroke="#000" stroke-width="1.5"/>
+                <text x="50" y="54" text-anchor="middle" font-size="9">+5Q</text>
+                <circle cx="100" cy="50" r="5" fill="#000"/>
+                <text x="100" y="70" text-anchor="middle" font-size="8">+6q</text>
+                <text x="50" y="92" text-anchor="middle" font-size="9">(a) R=2R</text>
+                <circle cx="180" cy="50" r="22" fill="none" stroke="#000" stroke-width="1.5"/>
+                <text x="180" y="54" text-anchor="middle" font-size="9">−4Q</text>
+                <circle cx="220" cy="50" r="5" fill="#000"/>
+                <text x="220" y="70" text-anchor="middle" font-size="8">+2q</text>
+                <text x="180" y="92" text-anchor="middle" font-size="9">(b) R</text>
+                <circle cx="300" cy="50" r="15" fill="none" stroke="#000" stroke-width="1.5"/>
+                <text x="300" y="54" text-anchor="middle" font-size="9">+8Q</text>
+                <circle cx="335" cy="50" r="5" fill="#000"/>
+                <text x="335" y="70" text-anchor="middle" font-size="8">−q</text>
+                <text x="300" y="92" text-anchor="middle" font-size="9">(c) R/2</text>
+            </svg>
+        </div>
+        <span class="concept-tag">Shell Theorem</span>
+        <span class="concept-tag">Coulomb's Law</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> A uniformly charged spherical shell exerts a force on an external particle as if all charge were at its center. Force: \(F = k\frac{|q_{\text{particle}}||Q_{\text{shell}}|}{r^2}\) where r = distance from center.
+        </div>
+        <div class="solution">
+            <p class="solution-step">(a) \(F_a \propto \frac{6q \cdot 5Q}{(2R)^2} = \frac{30qQ}{4R^2} = \frac{7.5qQ}{R^2}\)</p>
+            <p class="solution-step">(b) \(F_b \propto \frac{2q \cdot 4Q}{R^2} = \frac{8qQ}{R^2}\)</p>
+            <p class="solution-step">(c) \(F_c \propto \frac{q \cdot 8Q}{(R/2)^2} = \frac{8qQ}{R^2/4} = \frac{32qQ}{R^2}\) ← Largest (smallest radius)</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answer:</strong> <span class="boxed-answer">c, b, a</span>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="answer-block">
+        <div class="problem-header">Q3. Electron Equilibrium Position</div>
+        <div class="problem-text">
+            Figure 21-14 shows four situations in which charged particles are fixed in place on an axis. In which situations is there a point to the left of the particles where an electron will be in equilibrium?<br>
+            (a) +q, −3q &nbsp; (b) −q, +3q &nbsp; (c) +3q, −q &nbsp; (d) −3q, +q
+        </div>
+        <span class="concept-tag">Force Balance</span>
+        <span class="concept-tag">Attraction/Repulsion</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> Electron (−) is attracted to (+) and repelled by (−). For equilibrium LEFT of both particles: need one attractive force pulling right and one repulsive force pushing left, with equal magnitudes.
+        </div>
+        <div class="solution">
+            <p class="solution-step">(a) +q, −3q: e⁻ attracted to +q (→), repelled by −3q (←). <strong>Can balance.</strong></p>
+            <p class="solution-step">(b) −q, +3q: e⁻ repelled by −q (←), attracted to +3q (→). Both push RIGHT. No.</p>
+            <p class="solution-step">(c) +3q, −q: e⁻ attracted to +3q (→), repelled by −q (←). <strong>Can balance.</strong></p>
+            <p class="solution-step">(d) −3q, +q: e⁻ repelled by −3q (←), attracted to +q (→). Both push RIGHT. No.</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answer:</strong> <span class="boxed-answer">(a) and (c)</span>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="answer-block">
+        <div class="problem-header">Q5. Net Force on Central Particle Ranking</div>
+        <div class="problem-text">
+            Figure 21-16 shows four situations in which five charged particles are evenly spaced along an axis. Rank the situations according to the magnitude of the net electrostatic force on the central particle, greatest first.<br>
+            (1) −e, −e, [c], +e, −e &nbsp; (2) +e, +e, [c], +e, −e &nbsp; (3) −e, −e, [c], +e, +e &nbsp; (4) −e, +e, [c], +e, −e
+        </div>
+        <span class="concept-tag">Superposition</span>
+        <span class="concept-tag">Symmetry</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> Net force = vector sum of all individual forces. Symmetric charge distributions cancel; asymmetric ones don't. Check left vs. right "net charge" for quick analysis.
+        </div>
+        <div class="solution">
+            <p class="solution-step">(1) Left: −2e, Right: 0 (net). Asymmetric → nonzero force</p>
+            <p class="solution-step">(2) Left: +2e, Right: 0 (net). Asymmetric → nonzero force (same magnitude as 1)</p>
+            <p class="solution-step">(3) Left: −2e, Right: +2e. Partial cancellation → smaller force</p>
+            <p class="solution-step">(4) Left: 0, Right: 0. Perfect symmetry → <strong>zero force</strong></p>
+        </div>
+        <div class="final-answer">
+            <strong>Answer:</strong> <span class="boxed-answer">1 and 2 tie, then 3, then 4 (zero)</span>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="answer-block">
+        <div class="problem-header">Q9. Force Component Analysis</div>
+        <div class="problem-text">
+            Figure 21-20 shows situations where particles of charge +q or −q are fixed. Particles on x-axis are equidistant from y-axis. All have same |charge|. Particle p (positive) is at origin. Answer about forces on p from other particles.
+        </div>
+        <span class="concept-tag">Vector Components</span>
+        <span class="concept-tag">Symmetry Analysis</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> Forces add as vectors. \(F_x = F\cos\theta\), \(F_y = F\sin\theta\). Symmetric positions → x-components cancel, y-components add (or vice versa).
+        </div>
+        <div class="solution">
+            <p class="solution-step">(a) <span class="boxed-answer">Same</span> — Equal distances, equal |charge|</p>
+            <p class="solution-step">(b) <span class="boxed-answer">Less than 2F</span> — Vector addition at angles < scalar sum</p>
+            <p class="solution-step">(c) <span class="boxed-answer">Cancel</span> — x-components point opposite (symmetric about y-axis)</p>
+            <p class="solution-step">(d) <span class="boxed-answer">Add</span> — y-components point same direction</p>
+            <p class="solution-step">(e) <span class="boxed-answer">Adding components</span></p>
+            <p class="solution-step">(f) Situation 1: <span class="boxed-answer">+y direction</span> (g) Situation 2: <span class="boxed-answer">−y direction</span></p>
+            <p class="solution-step">(h) Situation 3: <span class="boxed-answer">+y direction</span> (i) Situation 4: <span class="boxed-answer">−y direction</span></p>
+        </div>
+    </div>
+
+    <div class="part-header page-break">Part B: Coulomb's Law Problems</div>
+
+    <!-- P1 -->
+    <div class="answer-block">
+        <div class="problem-header">P1. Two Equally Charged Particles</div>
+        <div class="problem-text">
+            Two equally charged particles are held \(3.2 \times 10^{-3}\) m apart and then released from rest. The initial acceleration of the first particle is 7.0 m/s² and that of the second is 9.0 m/s². If the mass of the first particle is \(6.3 \times 10^{-7}\) kg, find: (a) the mass of the second particle, (b) the magnitude of the charge of each particle.
+        </div>
+        <span class="concept-tag">Newton's 3rd Law</span>
+        <span class="concept-tag">Coulomb's Law</span>
+        <span class="concept-tag">F = ma</span>
+        <div class="concept-explain">
+            <strong>Key Concepts:</strong> Newton's 3rd Law: \(F_{12} = F_{21}\) → \(m_1 a_1 = m_2 a_2\). Coulomb's Law: \(F = k\frac{q^2}{r^2}\). Combine with \(F = ma\) to find charge.
+        </div>
+        <div class="solution">
+            <p class="solution-step"><strong>(a)</strong> From Newton's 3rd: \(m_1 a_1 = m_2 a_2\)</p>
+            <p class="solution-step">\(m_2 = \frac{m_1 a_1}{a_2} = \frac{(6.3 \times 10^{-7})(7.0)}{9.0} = 4.9 \times 10^{-7}\) kg</p>
+            <p class="solution-step"><strong>(b)</strong> Force: \(F = m_1 a_1 = (6.3 \times 10^{-7})(7.0) = 4.41 \times 10^{-6}\) N</p>
+            <p class="solution-step">From \(F = kq^2/r^2\): \(q = \sqrt{\frac{Fr^2}{k}} = \sqrt{\frac{(4.41 \times 10^{-6})(3.2 \times 10^{-3})^2}{8.99 \times 10^9}} = 7.1 \times 10^{-11}\) C</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answers:</strong> (a) <span class="boxed-answer">\(m_2 = 4.9 \times 10^{-7}\) kg</span> &nbsp; (b) <span class="boxed-answer">\(|q| = 7.1 \times 10^{-11}\) C</span>
+        </div>
+    </div>
+
+    <!-- P5 -->
+    <div class="answer-block">
+        <div class="problem-header">P5. Maximizing Electrostatic Force</div>
+        <div class="problem-text">
+            Of the charge \(Q\) initially on a tiny sphere, a portion \(q\) is to be transferred to a second, nearby sphere. Both spheres can be treated as particles. For what value of \(q/Q\) will the electrostatic force between the two spheres be maximized?
+        </div>
+        <span class="concept-tag">Optimization</span>
+        <span class="concept-tag">Calculus (dF/dq = 0)</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> After transfer: charges are \(q\) and \((Q-q)\). Force \(F \propto q(Q-q)\). To maximize, take derivative and set to zero: \(\frac{dF}{dq} = 0\).
+        </div>
+        <div class="solution">
+            <p class="solution-step">\(F = k\frac{q(Q-q)}{r^2} = \frac{k}{r^2}(qQ - q^2)\)</p>
+            <p class="solution-step">\(\frac{dF}{dq} = \frac{k}{r^2}(Q - 2q) = 0\)</p>
+            <p class="solution-step">\(Q - 2q = 0\) → \(q = Q/2\)</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answer:</strong> <span class="boxed-answer">\(q/Q = 1/2\)</span>
+        </div>
+    </div>
+
+    <!-- P7 -->
+    <div class="answer-block">
+        <div class="problem-header">P7. Four Particles in a Square</div>
+        <div class="problem-text">
+            In Fig. 21-22, four particles form a square with side a. The charges are \(q_1 = q_4 = Q\) and \(q_2 = q_3 = q\).<br>
+            (a) What is Q/q if the net electrostatic force on particles 1 and 4 is zero?<br>
+            (b) Is there any value of q that makes the net force on each particle zero? Explain.
+        </div>
+        <div class="diagram-container">
+            <svg width="140" height="140" viewBox="0 0 140 140">
+                <rect x="25" y="25" width="90" height="90" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4,2"/>
+                <circle cx="25" cy="25" r="8" fill="none" stroke="#000" stroke-width="1.5"/><text x="25" y="29" text-anchor="middle" font-size="8">1,Q</text>
+                <circle cx="115" cy="25" r="8" fill="none" stroke="#000" stroke-width="1.5"/><text x="115" y="29" text-anchor="middle" font-size="8">2,q</text>
+                <circle cx="25" cy="115" r="8" fill="none" stroke="#000" stroke-width="1.5"/><text x="25" y="119" text-anchor="middle" font-size="8">3,q</text>
+                <circle cx="115" cy="115" r="8" fill="none" stroke="#000" stroke-width="1.5"/><text x="115" y="119" text-anchor="middle" font-size="8">4,Q</text>
+            </svg>
+        </div>
+        <span class="concept-tag">Vector Force Balance</span>
+        <span class="concept-tag">Geometry (45°)</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> For particle 1: forces from 2,3 (along edges, distance a) and from 4 (diagonal, distance \(a\sqrt{2}\)). Edge forces add along diagonal direction. Balance requires opposite signs.
+        </div>
+        <div class="solution">
+            <p class="solution-step"><strong>(a)</strong> Forces on particle 1:</p>
+            <p class="solution-step">• \(F_{12} = F_{13} = k\frac{Qq}{a^2}\) (along edges, combine to diagonal)</p>
+            <p class="solution-step">• \(F_{14} = k\frac{Q^2}{2a^2}\) (along diagonal)</p>
+            <p class="solution-step">Balance: \(\sqrt{2} \cdot \frac{kQq}{a^2} = \frac{kQ^2}{2a^2}\) → \(\frac{Q}{q} = 2\sqrt{2}\)</p>
+            <p class="solution-step">For opposite directions: \(\frac{Q}{q} = -2\sqrt{2} \approx -2.83\)</p>
+            <p class="solution-step"><strong>(b)</strong> No — Cannot satisfy equilibrium for all 4 particles with only 2 charge values.</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answers:</strong> (a) <span class="boxed-answer">\(Q/q = -2\sqrt{2}\)</span> &nbsp; (b) <span class="boxed-answer">No</span>
+        </div>
+    </div>
+
+    <!-- P13 -->
+    <div class="answer-block page-break">
+        <div class="problem-header">P13. Particle 3 Position for Zero Net Force</div>
+        <div class="problem-text">
+            Particle 1 of charge \(+1.0 \, \mu\text{C}\) and particle 2 of charge \(-3.0 \, \mu\text{C}\) are held at separation \(L = 10.0\) cm on an x axis. If particle 3 of unknown charge \(q_3\) is to be located such that the net electrostatic force on it from particles 1 and 2 is zero, what must be: (a) the x coordinate, (b) the y coordinate of particle 3?
+        </div>
+        <div class="diagram-container">
+            <svg width="320" height="70" viewBox="0 0 320 70">
+                <line x1="30" y1="35" x2="290" y2="35" stroke="#000" stroke-width="1"/>
+                <circle cx="100" cy="35" r="10" fill="none" stroke="#000" stroke-width="1.5"/>
+                <text x="100" y="39" text-anchor="middle" font-size="8">q₁</text>
+                <text x="100" y="60" text-anchor="middle" font-size="8">+1.0μC</text>
+                <circle cx="200" cy="35" r="10" fill="none" stroke="#000" stroke-width="1.5"/>
+                <text x="200" y="39" text-anchor="middle" font-size="8">q₂</text>
+                <text x="200" y="60" text-anchor="middle" font-size="8">−3.0μC</text>
+                <text x="150" y="25" text-anchor="middle" font-size="9">L = 10.0 cm</text>
+                <text x="100" y="15" text-anchor="middle" font-size="8">x=0</text>
+                <text x="50" y="50" text-anchor="middle" font-size="8">q₃?</text>
+            </svg>
+        </div>
+        <span class="concept-tag">Force Balance</span>
+        <span class="concept-tag">Position Analysis</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> For zero net force on q₃, forces from q₁ and q₂ must be equal and opposite. Since \(|q_2| > |q_1|\), q₃ must be closer to q₁ (left of origin). Must be on x-axis for forces to be collinear.
+        </div>
+        <div class="solution">
+            <p class="solution-step"><strong>(b)</strong> Forces must be collinear → \(y = 0\)</p>
+            <p class="solution-step"><strong>(a)</strong> Let q₃ be at position \(-x\) (left of origin, x > 0):</p>
+            <p class="solution-step">\(\frac{k|q_1||q_3|}{x^2} = \frac{k|q_2||q_3|}{(x+L)^2}\) → \(\frac{1.0}{x^2} = \frac{3.0}{(x+10)^2}\)</p>
+            <p class="solution-step">\((x+10)^2 = 3x^2\) → \(x+10 = \sqrt{3}x\) → \(x = \frac{10}{\sqrt{3}-1} = 13.7\) cm</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answers:</strong> (a) <span class="boxed-answer">\(x = -13.7\) cm</span> &nbsp; (b) <span class="boxed-answer">\(y = 0\)</span>
+        </div>
+    </div>
+
+    <!-- P17 -->
+    <div class="answer-block">
+        <div class="problem-header">P17. Three Particles in Equilibrium</div>
+        <div class="problem-text">
+            Particle 1 of charge \(+q\) and particle 2 of charge \(+4.00q\) are held at separation \(L = 9.00\) cm on an x axis. If particle 3 of charge \(q_3\) is to be located such that the three particles remain in place when released, what must be: (a) the x coordinate of particle 3, (b) the ratio \(q_3/q\)?
+        </div>
+        <span class="concept-tag">Three-Body Equilibrium</span>
+        <span class="concept-tag">Sign Analysis</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> For ALL particles to be in equilibrium: q₃ must be between +q and +4q (both positive, so middle position works). q₃ must be negative to attract both. Position determined by force balance; charge determined by requiring q₁ equilibrium.
+        </div>
+        <div class="solution">
+            <p class="solution-step"><strong>(a)</strong> Force balance on q₃: \(\frac{k|q||q_3|}{x^2} = \frac{k|4q||q_3|}{(L-x)^2}\)</p>
+            <p class="solution-step">\(\frac{1}{x^2} = \frac{4}{(9-x)^2}\) → \(9-x = 2x\) → \(x = 3.0\) cm</p>
+            <p class="solution-step"><strong>(b)</strong> For q₁ equilibrium: \(\frac{kq \cdot |q_3|}{(3)^2} = \frac{kq \cdot 4q}{(9)^2}\)</p>
+            <p class="solution-step">\(\frac{|q_3|}{9} = \frac{4q}{81}\) → \(|q_3| = \frac{4q}{9}\)</p>
+            <p class="solution-step">Must be negative: \(q_3/q = -4/9\)</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answers:</strong> (a) <span class="boxed-answer">\(x = 3.0\) cm</span> &nbsp; (b) <span class="boxed-answer">\(q_3/q = -4/9\)</span>
+        </div>
+    </div>
+
+    <!-- P21 -->
+    <div class="answer-block">
+        <div class="problem-header">P21. Charge of Identical Ions</div>
+        <div class="problem-text">
+            The magnitude of the electrostatic force between two identical ions that are separated by a distance of \(5.0 \times 10^{-10}\) m is \(3.7 \times 10^{-9}\) N.<br>
+            (a) What is the charge of each ion?<br>
+            (b) How many electrons are "missing" from each ion (thus giving the ion its charge imbalance)?
+        </div>
+        <span class="concept-tag">Coulomb's Law</span>
+        <span class="concept-tag">Charge Quantization</span>
+        <div class="concept-explain">
+            <strong>Key Concept:</strong> Coulomb's Law \(F = kq^2/r^2\) gives charge. Charge quantization \(q = ne\) where \(e = 1.60 \times 10^{-19}\) C. Solve for n = number of missing electrons.
+        </div>
+        <div class="solution">
+            <p class="solution-step"><strong>(a)</strong> \(F = k\frac{q^2}{r^2}\) → \(q = \sqrt{\frac{Fr^2}{k}}\)</p>
+            <p class="solution-step">\(q = \sqrt{\frac{(3.7 \times 10^{-9})(5.0 \times 10^{-10})^2}{8.99 \times 10^9}} = 3.2 \times 10^{-19}\) C</p>
+            <p class="solution-step"><strong>(b)</strong> \(n = \frac{q}{e} = \frac{3.2 \times 10^{-19}}{1.6 \times 10^{-19}} = 2\) electrons</p>
+        </div>
+        <div class="final-answer">
+            <strong>Answers:</strong> (a) <span class="boxed-answer">\(|q| = 3.2 \times 10^{-19}\) C</span> &nbsp; (b) <span class="boxed-answer">\(n = 2\) electrons</span>
+        </div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-01-11 &copy; Copyright
+    </div>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP Calculus BC Homework Answer Key: Polar Coordinates &amp; 2019 FRQ #2</title>
+
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        tags: 'ams'
+    },
+    startup: { ready: () => { MathJax.startup.defaultReady(); } }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<style>
+/* ===================== base-print.css ===================== */
+@page { size: letter; margin: 0.5in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fafafa; }
+body { font-family: 'Century Schoolbook', 'Times New Roman', serif; color: #000; }
+.page { max-width: 720px; margin: 0 auto; padding: 50px 50px 40px 50px; background: #fff; }
+.page-break { page-break-before: always; break-before: page; }
+@media print {
+    html, body { background: #fff; }
+    .page { max-width: none; padding: 0.7in 0.6in 0.5in 0.6in; margin: 0; box-shadow: none; }
+    .answer-block, .example { page-break-inside: avoid; break-inside: avoid; }
+    .part-header, h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
+    .page-break { page-break-before: always; break-before: page; }
+}
+
+/* ===================== theme-girl.css ===================== */
+:root {
+    --color-primary:       #c2185b;
+    --color-primary-dark:  #880e4f;
+    --color-accent:        #7b1fa2;
+    --color-header-border: #c2185b;
+    --color-final-answer:  #2e7d32;
+    --color-warning:       #d84315;
+    --color-tag-border:    #c2185b;
+    --color-tag-text:      #c2185b;
+    --color-muted:         #555;
+    --color-rule:          #ccc;
+}
+
+/* ===================== level-high.css ===================== */
+body { font-family: 'Source Serif Pro', 'Georgia', 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.55; }
+h1, h2, h3, .part-header { font-family: 'Libre Baskerville', 'Georgia', serif; }
+.header { text-align: center; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--color-header-border); }
+.school-name { font-size: 9pt; letter-spacing: 4px; color: var(--color-primary); font-weight: bold; }
+.key-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; border: 1.5px solid var(--color-warning); color: var(--color-warning); }
+h1 { font-size: 15pt; margin: 6px 0 8px 0; font-weight: bold; line-height: 1.3; }
+.info { display: flex; justify-content: space-between; font-size: 10pt; margin-top: 6px; }
+.standard { font-size: 8pt; font-style: italic; margin-top: 4px; color: var(--color-muted); }
+.part-header { font-size: 13pt; font-weight: bold; color: var(--color-primary); margin: 22px 0 6px 0; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-primary); }
+
+.answer-block { margin: 14px 0; padding: 10px 14px; border: 1px solid #ddd; border-radius: 4px; page-break-inside: avoid; break-inside: avoid; }
+.problem-header { font-weight: bold; color: var(--color-primary); font-size: 11pt; margin-bottom: 5px; }
+.problem-text { font-size: 10pt; padding: 6px 10px; background: #f7f7f7; border-left: 3px solid #bbb; margin-bottom: 8px; line-height: 1.5; }
+.concept-tag { display: inline-block; font-size: 8pt; padding: 2px 8px; margin: 2px 3px 5px 0; border: 1px solid var(--color-tag-border); color: var(--color-tag-text); border-radius: 10px; }
+.solution { margin: 6px 0; padding-left: 8px; border-left: 3px solid var(--color-final-answer); }
+.solution-step { margin: 4px 0; font-size: 10pt; line-height: 1.7; }
+.final-answer { display: inline-block; border: 2px solid var(--color-final-answer); color: var(--color-final-answer); font-weight: bold; padding: 4px 12px; border-radius: 4px; margin-top: 6px; font-size: 11pt; }
+.footer { text-align: center; font-size: 8pt; color: #666; border-top: 1px solid var(--color-rule); margin-top: 20px; padding-top: 6px; }
+.note-aside { font-size: 9pt; color: var(--color-muted); font-style: italic; margin: 4px 0 4px 24px; }
+.big-formula { text-align: center; margin: 10px 0; font-size: 11pt; }
+.score-box { display: inline-block; border: 1.5px solid #888; padding: 2px 8px; border-radius: 3px; font-size: 9pt; color: #555; margin-left: 8px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="key-tag">ANSWER KEY</div>
+    <h1>AP Calculus BC Homework Answer Key: Polar Coordinates &amp; 2019 FRQ #2</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Rachel Kim</span>
+        <span><strong>Date:</strong> 2026-05-10</span>
+    </div>
+    <div class="standard">
+        <strong>Standard:</strong> AP Calculus BC — Topic 9.7–9.8 · CHA-5.D, CHA-5.E, FUN-3.G
+    </div>
+</div>
+
+<p style="font-style:italic;font-size:10pt;color:#555;margin-bottom:16px;">This key covers both the FRQ solutions (Parts a–d) and the five practice problems from the homework sheet.</p>
+
+<!-- ============================= -->
+<!-- FRQ SOLUTIONS (reference)     -->
+<!-- ============================= -->
+<div class="part-header">FRQ Solutions — 2019 AP Calc BC #2 (Summary)</div>
+
+<div class="answer-block">
+    <div class="problem-header">Part (a) — Area of Region S</div>
+    <div class="problem-text">Find the area of region S enclosed by \(r(\theta) = 3\sqrt{\theta}\sin(\theta^2)\), \(0 \le \theta \le \sqrt{\pi}\).</div>
+    <span class="concept-tag">Polar Area</span><span class="concept-tag">u-sub \(u=\theta^2\)</span><span class="concept-tag">Half-Angle</span>
+    <div class="solution">
+        <div class="solution-step">\(A = \frac{1}{2}\int_0^{\sqrt\pi}[r(\theta)]^2\,d\theta = \frac{9}{2}\int_0^{\sqrt\pi}\theta\sin^2(\theta^2)\,d\theta\)</div>
+        <div class="solution-step">Let \(u = \theta^2\), \(du = 2\theta\,d\theta\):<br>\(= \frac{9}{4}\int_0^{\pi}\sin^2(u)\,du = \frac{9}{8}\int_0^{\pi}(1-\cos 2u)\,du\)</div>
+        <div class="solution-step">\(= \frac{9}{8}\Bigl[u - \frac{\sin 2u}{2}\Bigr]_0^{\pi} = \frac{9}{8}(\pi - 0) = \frac{9\pi}{8}\)</div>
+    </div>
+    <div class="final-answer">\(A = \dfrac{9\pi}{8} \approx 3.534\)</div>
+    <span class="score-box">AP: 4 pts — setup + substitution + identity + evaluation</span>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Part (b) — Average Distance from Origin</div>
+    <div class="problem-text">Find the average distance from the origin to a point on the curve.</div>
+    <span class="concept-tag">Average Value</span><span class="concept-tag">Calculator Required</span>
+    <div class="solution">
+        <div class="solution-step">\(\bar{r} = \frac{1}{\sqrt\pi}\int_0^{\sqrt\pi}3\sqrt{\theta}\sin(\theta^2)\,d\theta\)</div>
+        <div class="solution-step">No elementary antiderivative. Calculator: \(\int_0^{\sqrt\pi}3\sqrt\theta\sin(\theta^2)\,d\theta \approx 2.771\)</div>
+        <div class="solution-step">\(\bar{r} \approx \frac{2.771}{\sqrt\pi} \approx \frac{2.771}{1.7725} \approx 1.563\)</div>
+    </div>
+    <div class="final-answer">\(\bar{r} \approx 1.563\)</div>
+    <span class="score-box">AP: 3 pts — correct formula + correct limits + decimal</span>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Part (c) — Equal-Area Line \(y = mx\)</div>
+    <div class="problem-text">Write an integral equation whose solution gives \(m\).</div>
+    <span class="concept-tag">Polar Area</span><span class="concept-tag">Setup Only</span>
+    <div class="solution">
+        <div class="solution-step">Line \(y = mx\) corresponds to angle \(\theta_0 = \arctan m\). Area below the line (from \(0\) to \(\theta_0\)) must equal half the total:</div>
+        <div class="solution-step">\(\frac{1}{2}\int_0^{\arctan m}9\theta\sin^2(\theta^2)\,d\theta = \frac{1}{2}\cdot\frac{9\pi}{8}\)</div>
+    </div>
+    <div class="final-answer">\(\displaystyle\int_0^{\arctan m}\theta\sin^2(\theta^2)\,d\theta = \frac{\pi}{8}\)</div>
+    <span class="score-box">AP: 3 pts — correct limits + correct integrand + correct RHS</span>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Part (d) — \(\lim_{k\to\infty}A(k)\)</div>
+    <div class="problem-text">Find the limit of the area inside \(r = k\cos\theta\) and inside S.</div>
+    <span class="concept-tag">Circle Identity</span><span class="concept-tag">Geometric Limit</span>
+    <div class="solution">
+        <div class="solution-step">\(r = k\cos\theta\) is the circle \((x-k/2)^2 + y^2 = (k/2)^2\): center \((k/2, 0)\), radius \(k/2\).</div>
+        <div class="solution-step">As \(k\to\infty\): center moves to \(+\infty\) right; radius \(\to\infty\). For any fixed point in S with \(\theta_0 &lt; \pi/2\), it satisfies \(r_0 &lt; k\cos\theta_0\) for all \(k &gt; r_0/\cos\theta_0\) — so it is inside the circle.</div>
+        <div class="solution-step">The only points of S potentially missed are at \(\theta_0 = \pi/2\), forming a set of measure zero. Thus \(A(k) \nearrow A(S)\) as \(k\to\infty\).</div>
+    </div>
+    <div class="final-answer">\(\displaystyle\lim_{k\to\infty}A(k) = \frac{9\pi}{8}\)</div>
+    <span class="score-box">AP: 3 pts — circle identification + containment argument + limit = Area(S)</span>
+</div>
+
+<!-- ============================= -->
+<!-- PRACTICE PROBLEM ANSWERS      -->
+<!-- ============================= -->
+<div class="part-header page-break">Practice Problems — Answer Key</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 1 — Coordinate Conversion: \(r = 4\sin\theta\)</div>
+    <div class="problem-text">Convert to Cartesian form and identify the shape, center, radius.</div>
+    <span class="concept-tag">Polar-Cartesian</span><span class="concept-tag">Circle Identity</span>
+    <div class="solution">
+        <div class="solution-step">Multiply both sides by \(r\): \(r^2 = 4r\sin\theta\).</div>
+        <div class="solution-step">Since \(r^2 = x^2+y^2\) and \(r\sin\theta = y\): \(x^2 + y^2 = 4y\).</div>
+        <div class="solution-step">Complete the square: \(x^2 + (y^2 - 4y + 4) = 4\), so \(x^2 + (y-2)^2 = 4\).</div>
+    </div>
+    <div class="final-answer">Circle centered at \((0, 2)\), radius \(2\). Cartesian: \(x^2 + (y-2)^2 = 4\).</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 2 — Why \(\frac{1}{2}\int r^2\,d\theta\) and not \(\int r\,d\theta\)?</div>
+    <div class="problem-text">Explain the derivation in your own words.</div>
+    <span class="concept-tag">Conceptual</span><span class="concept-tag">Sector Wedge</span>
+    <div class="solution">
+        <div class="solution-step">A thin wedge of angle \(d\theta\) at radius \(r\) is like a tiny sector of a circle. The full circle of radius \(r\) has area \(\pi r^2\). The wedge is the fraction \(d\theta / 2\pi\) of that, giving area \(\frac{d\theta}{2\pi}\cdot\pi r^2 = \frac{1}{2}r^2\,d\theta\).</div>
+        <div class="solution-step">If we used \(\int r\,d\theta\) instead, we would be summing arc-lengths (distances), not areas. The extra factor of \(\frac{r}{2}\) comes from the fact that a sector's area depends on \(r^2\) (two-dimensional), not \(r\) (one-dimensional).</div>
+        <div class="solution-step">Analogy: the area of a triangle is \(\frac{1}{2}\cdot base \cdot height\), not just \(base\). The polar area formula has the same \(\frac{1}{2}\) for the same reason — two dimensions require squaring the radius.</div>
+    </div>
+    <div class="final-answer">The area element is \(dA = \frac{1}{2}r^2\,d\theta\) because a sector of angle \(d\theta\) has area proportional to \(r^2\), not \(r\).</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 3 — Area of One Petal of \(r = 2\cos(3\theta)\)</div>
+    <div class="problem-text">One petal: \(-\pi/6 \le \theta \le \pi/6\).</div>
+    <span class="concept-tag">Polar Area</span><span class="concept-tag">Half-Angle</span>
+    <div class="solution">
+        <div class="solution-step">\(A = \frac{1}{2}\int_{-\pi/6}^{\pi/6}[2\cos(3\theta)]^2\,d\theta = \frac{1}{2}\int_{-\pi/6}^{\pi/6}4\cos^2(3\theta)\,d\theta = 2\int_{-\pi/6}^{\pi/6}\cos^2(3\theta)\,d\theta\)</div>
+        <div class="solution-step">Half-angle: \(\cos^2(3\theta) = \frac{1+\cos(6\theta)}{2}\).</div>
+        <div class="solution-step">\(A = 2\int_{-\pi/6}^{\pi/6}\frac{1+\cos(6\theta)}{2}\,d\theta = \int_{-\pi/6}^{\pi/6}(1+\cos 6\theta)\,d\theta\)</div>
+        <div class="solution-step">\(= \Bigl[\theta + \frac{\sin 6\theta}{6}\Bigr]_{-\pi/6}^{\pi/6} = \left(\frac{\pi}{6} + \frac{\sin\pi}{6}\right) - \left(-\frac{\pi}{6} + \frac{\sin(-\pi)}{6}\right) = \frac{\pi}{6} + 0 + \frac{\pi}{6} - 0 = \frac{\pi}{3}\)</div>
+    </div>
+    <div class="final-answer">\(A = \dfrac{\pi}{3}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 4 — \(\displaystyle\int_0^{\sqrt\pi}\theta\sin(\theta^2)\,d\theta\)</div>
+    <div class="problem-text">Evaluate using substitution \(u = \theta^2\).</div>
+    <span class="concept-tag">U-Substitution</span>
+    <div class="solution">
+        <div class="solution-step">Let \(u = \theta^2\), \(du = 2\theta\,d\theta\), so \(\theta\,d\theta = \frac{du}{2}\).</div>
+        <div class="solution-step">Limits: \(\theta=0 \Rightarrow u=0\); \(\theta=\sqrt\pi \Rightarrow u=\pi\).</div>
+        <div class="solution-step">\(\int_0^{\sqrt\pi}\theta\sin(\theta^2)\,d\theta = \int_0^\pi\sin(u)\cdot\frac{du}{2} = \frac{1}{2}\Bigl[-\cos u\Bigr]_0^\pi = \frac{1}{2}(-\cos\pi + \cos 0) = \frac{1}{2}(1+1) = 1\)</div>
+    </div>
+    <div class="final-answer">\(\displaystyle\int_0^{\sqrt\pi}\theta\sin(\theta^2)\,d\theta = 1\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 5 — Average Value of \(r = \sin\theta\), \(0 \le \theta \le \pi\)</div>
+    <div class="problem-text">Find \(\bar{r}\) and its geometric meaning.</div>
+    <span class="concept-tag">Average Value</span>
+    <div class="solution">
+        <div class="solution-step">\(\bar{r} = \frac{1}{\pi}\int_0^{\pi}\sin\theta\,d\theta = \frac{1}{\pi}\Bigl[-\cos\theta\Bigr]_0^\pi = \frac{1}{\pi}(-\cos\pi + \cos 0) = \frac{1}{\pi}(1+1) = \frac{2}{\pi}\)</div>
+        <div class="solution-step"><strong>Geometric meaning:</strong> The curve \(r = \sin\theta\) traces a circle of diameter 1 (radius \(\frac{1}{2}\), centered at \((0, \frac{1}{2})\)) as \(\theta\) goes from 0 to \(\pi\). The average distance from the origin is \(\frac{2}{\pi} \approx 0.637\), which is slightly above the radius \(\frac{1}{2} = 0.5\) — consistent with the circle being offset from the origin.</div>
+    </div>
+    <div class="final-answer">\(\bar{r} = \dfrac{2}{\pi} \approx 0.637\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 6 — Prove \(r = 6\cos\theta\) is a Circle</div>
+    <div class="problem-text">State center, radius, Cartesian equation.</div>
+    <span class="concept-tag">Circle Identity</span>
+    <div class="solution">
+        <div class="solution-step">Multiply both sides by \(r\): \(r^2 = 6r\cos\theta\).</div>
+        <div class="solution-step">Substitute \(r^2 = x^2+y^2\) and \(r\cos\theta = x\): \(x^2+y^2 = 6x\).</div>
+        <div class="solution-step">Complete the square in \(x\): \((x^2 - 6x + 9) + y^2 = 9\), so \((x-3)^2 + y^2 = 9\).</div>
+    </div>
+    <div class="final-answer">Circle: center \((3, 0)\), radius \(3\). Cartesian: \((x-3)^2 + y^2 = 9\).</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 7 — \(\lim_{k\to\infty} B(k)\) for \(r(\theta) = 2\theta\), \(0 \le \theta \le \pi\)</div>
+    <div class="problem-text">What does \(\lim_{k\to\infty}B(k)\) equal? Justify without computing.</div>
+    <span class="concept-tag">Circle Containment</span><span class="concept-tag">Conceptual Limit</span>
+    <div class="solution">
+        <div class="solution-step">The region bounded by \(r = 2\theta\), \(0 \le \theta \le \pi\) is a spiral-arm region. Any point \((r_0, \theta_0)\) in this region with \(\theta_0 &lt; \pi/2\) satisfies \(r_0 &lt; k\cos\theta_0\) for all sufficiently large \(k\), so it is eventually inside \(r = k\cos\theta\).</div>
+        <div class="solution-step">Points with \(\theta_0 \ge \pi/2\) satisfy \(\cos\theta_0 \le 0\), so \(r = k\cos\theta \le 0\) — these points are never inside the circle (since \(r \ge 0\) on the circle only for \(\theta \in [-\pi/2, \pi/2]\)).</div>
+        <div class="solution-step">Therefore \(\lim_{k\to\infty}B(k) = \) area of the sub-region of S with \(0 \le \theta \le \pi/2\) (i.e., \(\theta \le \pi/2\), the part in the right half-plane).</div>
+        <div class="solution-step">This differs from the FRQ! In the FRQ, region S had \(\theta \le \sqrt\pi \approx 1.77 &lt; \pi/2\), so the entire region was in the right half-plane. Here, the spiral extends to \(\theta = \pi\), crossing into the left half-plane. Only the \(\theta \in [0, \pi/2]\) portion is captured.</div>
+    </div>
+    <div class="final-answer">\(\lim_{k\to\infty}B(k) = \frac{1}{2}\int_0^{\pi/2}(2\theta)^2\,d\theta = \frac{1}{2}\int_0^{\pi/2}4\theta^2\,d\theta = \frac{\pi^3}{12}\) (area of the right-half sub-region only)</div>
+    <p class="note-aside">Key lesson: When the region extends beyond \(\theta = \pi/2\) (into the left half-plane), the circle \(r = k\cos\theta\) cannot capture those parts — its polar curve only exists where \(\cos\theta \ge 0\).</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    Created by Newton School &mdash; 2026-05-10 &copy; Copyright &nbsp;|&nbsp; ANSWER KEY — For Instructor Use
+</div>
+
+</div>
+</body>
+</html>

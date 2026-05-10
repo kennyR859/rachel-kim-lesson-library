@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP Calculus BC Homework: Polar Coordinates &amp; 2019 FRQ #2</title>
+
+<!-- MathJax -->
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        tags: 'ams'
+    },
+    startup: {
+        ready: () => { MathJax.startup.defaultReady(); }
+    }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<!-- JSXGraph -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsxgraph/distrib/jsxgraph.css">
+<script src="https://cdn.jsdelivr.net/npm/jsxgraph/distrib/jsxgraphcore.js"></script>
+
+<style>
+/* ===================== base-print.css ===================== */
+@page { size: letter; margin: 0.5in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fafafa; }
+body { font-family: 'Century Schoolbook', 'Times New Roman', serif; color: #000; }
+.page { max-width: 720px; margin: 0 auto; padding: 50px 50px 40px 50px; background: #fff; }
+.page-break { page-break-before: always; break-before: page; }
+@media print {
+    html, body { background: #fff; }
+    .page { max-width: none; padding: 0.7in 0.6in 0.5in 0.6in; margin: 0; box-shadow: none; }
+    .problem, .answer-block, .reminder, .example, .word-problem, .concept-box, .derivation-box {
+        page-break-inside: avoid; break-inside: avoid;
+    }
+    .part-header, .directions, .problem-header, h1, h2, h3 {
+        page-break-after: avoid; break-after: avoid;
+    }
+    .page-break { page-break-before: always; break-before: page; }
+    .no-print { display: none !important; }
+}
+
+/* ===================== theme-girl.css ===================== */
+:root {
+    --color-primary:       #c2185b;
+    --color-primary-dark:  #880e4f;
+    --color-accent:        #7b1fa2;
+    --color-header-border: #c2185b;
+    --color-final-answer:  #2e7d32;
+    --color-warning:       #d84315;
+    --color-parent-note:   #6a1b9a;
+    --color-tag-bg:        transparent;
+    --color-tag-border:    #c2185b;
+    --color-tag-text:      #c2185b;
+    --color-muted:         #555;
+    --color-rule:          #ccc;
+}
+
+/* ===================== level-high.css ===================== */
+body { font-family: 'Source Serif Pro', 'Georgia', 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.55; }
+h1, h2, h3, .part-header { font-family: 'Libre Baskerville', 'Georgia', serif; }
+
+.header { text-align: center; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--color-header-border); }
+.school-name { font-size: 9pt; letter-spacing: 4px; color: var(--color-primary); font-weight: bold; }
+.subject-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; border: 1.5px solid var(--color-primary); color: var(--color-primary); }
+.key-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; border: 1.5px solid var(--color-warning); color: var(--color-warning); }
+h1 { font-size: 15pt; margin: 6px 0 8px 0; font-weight: bold; line-height: 1.3; }
+.info { display: flex; justify-content: space-between; font-size: 10pt; margin-top: 6px; }
+.standard { font-size: 8pt; font-style: italic; margin-top: 4px; color: var(--color-muted); }
+
+.part-header { font-size: 13pt; font-weight: bold; color: var(--color-primary); margin: 22px 0 6px 0; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-primary); }
+.directions { font-size: 10pt; font-style: italic; color: #333; margin-bottom: 12px; line-height: 1.5; }
+.directions strong { color: #000; font-style: normal; }
+
+.problem { margin: 14px 0; font-size: 10.5pt; line-height: 1.6; padding-left: 8px; border-left: 3px solid var(--color-primary); }
+.q-num { display: inline-block; min-width: 26px; font-weight: bold; color: var(--color-primary); }
+.ans-line { display: inline-block; border-bottom: 1.5px solid #000; min-width: 80px; height: 18px; margin: 0 4px; vertical-align: bottom; }
+.work-space { min-height: 120px; margin-left: 24px; margin-top: 6px; }
+
+.concept-box { border: 1.5px solid var(--color-accent); background: transparent; padding: 10px 14px; margin: 12px 0; font-size: 10pt; border-left-width: 4px; }
+.concept-box .title { font-weight: bold; color: var(--color-accent); margin-bottom: 6px; font-size: 11pt; }
+
+.derivation-box { border: 1.5px solid #1565c0; background: transparent; padding: 10px 14px; margin: 12px 0; font-size: 10pt; border-left-width: 4px; }
+.derivation-box .title { font-weight: bold; color: #1565c0; margin-bottom: 6px; font-size: 11pt; }
+
+.graph-container { margin: 12px auto; page-break-inside: avoid; break-inside: avoid; }
+.jxgbox { max-width: 500px; height: 350px; margin: 0 auto; border: 1px solid #ccc; }
+
+.example { border: 2px solid var(--color-final-answer); padding: 12px 16px; margin: 14px 0; page-break-inside: avoid; break-inside: avoid; }
+.example-title { font-weight: bold; color: var(--color-final-answer); margin-bottom: 6px; font-size: 11pt; }
+.example-solution { border-left: 3px solid var(--color-final-answer); padding-left: 12px; margin-top: 8px; font-size: 10pt; }
+
+.footer { text-align: center; font-size: 8pt; color: #666; border-top: 1px solid var(--color-rule); margin-top: 20px; padding-top: 6px; }
+
+.answer-block { margin: 14px 0; padding: 10px 14px; border: 1px solid #ddd; border-radius: 4px; page-break-inside: avoid; break-inside: avoid; }
+.problem-header { font-weight: bold; color: var(--color-primary); font-size: 11pt; margin-bottom: 5px; }
+.problem-text { font-size: 10pt; padding: 6px 10px; background: #f7f7f7; border-left: 3px solid #bbb; margin-bottom: 8px; line-height: 1.5; }
+.concept-tag { display: inline-block; font-size: 8pt; padding: 2px 8px; margin: 2px 3px 5px 0; border: 1px solid var(--color-tag-border); color: var(--color-tag-text); border-radius: 10px; }
+.solution { margin: 6px 0; padding-left: 8px; border-left: 3px solid var(--color-final-answer); }
+.solution-step { margin: 4px 0; font-size: 10pt; line-height: 1.6; }
+.final-answer { display: inline-block; border: 2px solid var(--color-final-answer); color: var(--color-final-answer); font-weight: bold; padding: 4px 12px; border-radius: 4px; margin-top: 6px; font-size: 11pt; }
+
+/* ===================== Custom additions ===================== */
+.slider-label { font-size: 9pt; text-align: center; margin-top: 4px; color: var(--color-muted); font-style: italic; }
+.two-col { display: flex; gap: 20px; align-items: flex-start; }
+.two-col > div { flex: 1; }
+.frq-box { border: 2px solid #37474f; padding: 12px 16px; margin: 14px 0; background: transparent; }
+.frq-box .frq-label { font-weight: bold; color: #37474f; font-size: 10pt; margin-bottom: 6px; letter-spacing: 1px; }
+.step-table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 10pt; }
+.step-table td { padding: 4px 8px; vertical-align: top; }
+.step-table td:first-child { font-weight: bold; color: var(--color-accent); width: 60px; white-space: nowrap; }
+.highlight-box { border: 2px solid var(--color-primary); padding: 8px 14px; margin: 10px 0; }
+.green-box { border: 2px solid var(--color-final-answer); padding: 8px 14px; margin: 10px 0; color: var(--color-final-answer); font-weight: bold; font-size: 11pt; }
+.note-aside { font-size: 9pt; color: var(--color-muted); font-style: italic; margin: 4px 0 4px 24px; }
+.big-formula { text-align: center; margin: 14px 0; font-size: 12pt; }
+.vis-caption { font-size: 9pt; font-style: italic; text-align: center; color: var(--color-muted); margin-top: 6px; }
+.section-intro { background: transparent; border-left: 4px solid var(--color-primary); padding: 6px 12px; margin: 10px 0; font-size: 10pt; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ===== HEADER ===== -->
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="subject-tag">AP CALCULUS BC</div>
+    <h1>Polar Coordinates: Deep Dive &amp; 2019 AP Calculus BC FRQ #2</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Rachel Kim</span>
+        <span><strong>Date:</strong> 2026-05-10</span>
+    </div>
+    <div class="standard">
+        <strong>Standard:</strong> AP Calculus BC — Topic 9.7 (Areas in Polar Coordinates), 9.8 (Arc Length in Polar Coordinates) · College Board Learning Objective CHA-5.D, CHA-5.E, FUN-3.G.
+    </div>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 1 — POLAR COORDINATES: INTUITION & RIGOR      -->
+<!-- ===================================================== -->
+<div class="part-header">Section 1 — Why Polar Coordinates?</div>
+
+<div class="section-intro">
+    Cartesian coordinates \((x, y)\) are perfect when motion is along straight lines or axes. But many natural phenomena — planetary orbits, spiral galaxies, oscillating signals — have <em>rotational</em> structure. Polar coordinates let distance \(r\) and angle \(\theta\) speak for themselves.
+</div>
+
+<!-- 1.1 Coordinate system -->
+<div class="concept-box">
+    <div class="title">1.1 The Polar Coordinate System</div>
+    <p>Every point \(P\) in the plane is described by an ordered pair \((r, \theta)\) where:</p>
+    <ul style="margin:6px 0 6px 20px;">
+        <li>\(r\) = distance from the origin (pole) — can be negative (reflects through origin)</li>
+        <li>\(\theta\) = angle from the positive \(x\)-axis, measured counter-clockwise (radians)</li>
+    </ul>
+    <p><strong>Conversion identities (always exact, no approximation):</strong></p>
+    <div class="big-formula">
+        \[ x = r\cos\theta, \quad y = r\sin\theta \]
+        \[ r^2 = x^2 + y^2, \quad \theta = \arctan\!\left(\frac{y}{x}\right) \text{ (adjusted by quadrant)} \]
+    </div>
+    <p class="note-aside">Negative \(r\): the point \((-2, \pi/4)\) is the same as \((2, 5\pi/4)\). Polar representation is <em>not unique</em> — adding \(2\pi k\) to \(\theta\) or negating \(r\) and adding \(\pi\) gives the same point.</p>
+</div>
+
+<!-- 1.2 Why polar is natural -->
+<div class="concept-box">
+    <div class="title">1.2 Why Polar is Natural — Three Reasons</div>
+    <table style="width:100%;border-collapse:collapse;font-size:10pt;margin-top:6px;">
+        <tr>
+            <td style="padding:5px 8px;border-bottom:1px solid #ddd;font-weight:bold;color:var(--color-accent);width:38%;">Rotational symmetry</td>
+            <td style="padding:5px 8px;border-bottom:1px solid #ddd;">Circles, spirals, roses: \(r = f(\theta)\) is a clean function; in Cartesian it would be implicit.</td>
+        </tr>
+        <tr>
+            <td style="padding:5px 8px;border-bottom:1px solid #ddd;font-weight:bold;color:var(--color-accent);">Distance from origin is the variable</td>
+            <td style="padding:5px 8px;border-bottom:1px solid #ddd;">Gravity, electrostatics, waves all decay with \(r\). Physical laws look simpler.</td>
+        </tr>
+        <tr>
+            <td style="padding:5px 8px;font-weight:bold;color:var(--color-accent);">Area swept by angle</td>
+            <td style="padding:5px 8px;">Kepler's equal-area law: equal \(\Delta\theta\) sweeps equal areas when \(r\) stays constant — natural to integrate over \(\theta\).</td>
+        </tr>
+    </table>
+</div>
+
+<!-- 1.3 Area element DERIVATION -->
+<div class="derivation-box">
+    <div class="title">1.3 Area Element — Sector Wedge Derivation</div>
+    <p>Consider a thin sector (wedge) of angle \(d\theta\) at radius \(r(\theta)\).</p>
+    <p><strong>Area of a full circle</strong> with radius \(r\): \(\pi r^2\). A sector of angle \(d\theta\) out of \(2\pi\) total has area:</p>
+    \[ dA = \frac{d\theta}{2\pi} \cdot \pi r^2 = \frac{1}{2}r^2\,d\theta \]
+    <p>This is exact in the limit \(d\theta \to 0\). Therefore the <strong>area enclosed</strong> by a polar curve from \(\theta = \alpha\) to \(\theta = \beta\):</p>
+    <div class="big-formula">
+        \[\boxed{A = \frac{1}{2}\int_\alpha^\beta \bigl[r(\theta)\bigr]^2\,d\theta}\]
+    </div>
+    <p><strong>Geometric intuition:</strong> we are summing infinitely thin pie slices. Each slice has radius \(r(\theta)\), opening angle \(d\theta\), and area \(\tfrac{1}{2}r^2\,d\theta\). This is the <em>same idea</em> as \(\int f(x)\,dx\) summing thin rectangles — just wedges instead of rectangles.</p>
+</div>
+
+<!-- 1.4 Arc Length -->
+<div class="concept-box">
+    <div class="title">1.4 Arc Length and Average Value in Polar</div>
+    <p><strong>Arc length</strong> from \(\alpha\) to \(\beta\):</p>
+    \[ L = \int_\alpha^\beta \sqrt{r^2 + \left(\frac{dr}{d\theta}\right)^2}\,d\theta \]
+    <p><strong>Average value of \(r\)</strong> over \([\alpha, \beta]\):</p>
+    \[ \bar{r} = \frac{1}{\beta - \alpha}\int_\alpha^\beta r(\theta)\,d\theta \]
+    <p>This is exactly what Part (b) of the FRQ asks: the average distance from the origin.</p>
+</div>
+
+<!-- 1.5 Classic curves -->
+<div class="concept-box">
+    <div class="title">1.5 Classic Polar Curves You Must Know</div>
+    <table class="step-table" style="border-collapse:collapse;width:100%;">
+        <tr style="border-bottom:1.5px solid var(--color-accent);">
+            <td style="font-weight:bold;color:var(--color-accent);">Curve</td>
+            <td style="font-weight:bold;color:var(--color-accent);">Equation</td>
+            <td style="font-weight:bold;color:var(--color-accent);">Shape</td>
+        </tr>
+        <tr style="border-bottom:1px solid #ddd;"><td>Circle through origin</td><td>\(r = a\cos\theta\) or \(r = a\sin\theta\)</td><td>Circle, diameter \(|a|\)</td></tr>
+        <tr style="border-bottom:1px solid #ddd;"><td>Cardioid</td><td>\(r = a(1+\cos\theta)\)</td><td>Heart shape</td></tr>
+        <tr style="border-bottom:1px solid #ddd;"><td>Rose (n petals)</td><td>\(r = a\cos(n\theta)\), \(n\) odd: \(n\) petals; \(n\) even: \(2n\) petals</td><td>Flower</td></tr>
+        <tr style="border-bottom:1px solid #ddd;"><td>Lemniscate</td><td>\(r^2 = a^2\cos(2\theta)\)</td><td>Figure-8 / infinity</td></tr>
+        <tr><td>Archimedean spiral</td><td>\(r = a\theta\)</td><td>Outward spiral</td></tr>
+    </table>
+    <p style="margin-top:8px;"><strong>Why is \(r = a\cos\theta\) a circle?</strong> Multiply both sides by \(r\): \(r^2 = ar\cos\theta\), so \(x^2+y^2 = ax\), completing the square: \((x - a/2)^2 + y^2 = (a/2)^2\). This is a circle of radius \(|a|/2\) centered at \((a/2, 0)\). <em>This identity is critical for Part (d).</em></p>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 2 — INTERACTIVE VISUALIZATIONS                -->
+<!-- ===================================================== -->
+<div class="part-header page-break">Section 2 — Interactive Visualizations</div>
+
+<p class="directions"><strong>Instructions:</strong> Use the sliders below to explore the behavior of the polar curve. Move them slowly and observe how the curve traces out. These graphs run live in your browser — no internet needed after load.</p>
+
+<!-- Graph 1: r(θ) sweep -->
+<div class="graph-container no-print">
+    <div class="concept-box">
+        <div class="title">Visualization 1 — Tracing \(r(\theta) = 3\sqrt{\theta}\sin(\theta^2)\), Region S</div>
+        <p>Drag the <strong>blue slider</strong> to control the sweep angle \(\theta_{max}\). Watch the curve trace from the origin outward as \(\theta\) goes from 0 to \(\sqrt{\pi}\).</p>
+        <div id="board1" class="jxgbox" style="width:100%;max-width:560px;height:380px;"></div>
+        <div class="slider-label">Slider: \(\theta_{max}\) from 0 to \(\sqrt{\pi} \approx 1.7725\). Red shading = region S swept so far.</div>
+    </div>
+</div>
+
+<!-- Graph 2: r = k cos θ circle -->
+<div class="graph-container no-print">
+    <div class="concept-box">
+        <div class="title">Visualization 2 — Circle \(r = k\cos\theta\) as \(k \to \infty\)</div>
+        <p>Drag the <strong>green slider</strong> to increase \(k\). Observe: the circle \(r = k\cos\theta\) has center at \((k/2,\, 0)\) and radius \(k/2\). As \(k\) grows, the circle engulfs more of region S. The fraction of S inside the circle is \(A(k)/\text{Area}(S)\).</p>
+        <div id="board2" class="jxgbox" style="width:100%;max-width:560px;height:380px;"></div>
+        <div class="slider-label">Slider: \(k\) from 0 to 20. Blue = region S outline; green = \(r = k\cos\theta\) circle.</div>
+    </div>
+</div>
+
+<!-- Print-only static description -->
+<div class="concept-box" style="display:none;" class="print-only">
+    <div class="title">Visualizations (Browser Required)</div>
+    <p>Open this file in Chrome to see interactive JSXGraph visualizations of \(r(\theta) = 3\sqrt{\theta}\sin(\theta^2)\) and \(r = k\cos\theta\).</p>
+</div>
+
+<script>
+// ============================================================
+// Graph 1: Sweep of r(θ) = 3√θ sin(θ²), 0 ≤ θ ≤ √π
+// ============================================================
+(function() {
+    var brd = JXG.JSXGraph.initBoard('board1', {
+        boundingbox: [-5, 5, 5, -5],
+        axis: true,
+        grid: false,
+        showCopyright: false,
+        showNavigation: false,
+        pan: { enabled: false },
+        zoom: { enabled: false }
+    });
+
+    // Slider for θ_max
+    var sl = brd.create('slider', [[−4.5, −4.3], [4.5, −4.3], [0, 0.01, Math.sqrt(Math.PI)]], {
+        name: 'θmax', snapWidth: 0.01, label: {fontSize: 12}
+    });
+
+    var sqrtPi = Math.sqrt(Math.PI);
+
+    // r(θ) function
+    function r(t) {
+        if (t <= 0) return 0;
+        return 3 * Math.sqrt(t) * Math.sin(t * t);
+    }
+
+    // Polar to cartesian
+    function polarX(t) { return r(t) * Math.cos(t); }
+    function polarY(t) { return r(t) * Math.sin(t); }
+
+    // Curve traced up to slider value
+    var curve = brd.create('curve', [
+        function(t) { return polarX(t); },
+        function(t) { return polarY(t); },
+        0,
+        function() { return Math.max(0.001, sl.Value()); }
+    ], { strokeColor: '#c2185b', strokeWidth: 2.5 });
+
+    // Filled region (approximate with polygon of many points)
+    var filledRegion = brd.create('curve', [
+        function(t) {
+            var N = 120;
+            var tMax = Math.max(0.001, sl.Value());
+            var pts_x = [0];
+            var pts_y = [0];
+            for (var i = 0; i <= N; i++) {
+                var th = tMax * i / N;
+                pts_x.push(polarX(th));
+                pts_y.push(polarY(th));
+            }
+            pts_x.push(0);
+            pts_y.push(0);
+            // This trick: return x coords as function of index
+            if (t < 0) return pts_x[0];
+            var idx = Math.min(Math.floor(t * (pts_x.length-1)), pts_x.length-1);
+            return pts_x[idx];
+        },
+        function(t) {
+            var N = 120;
+            var tMax = Math.max(0.001, sl.Value());
+            var pts_y2 = [0];
+            for (var i = 0; i <= N; i++) {
+                var th = tMax * i / N;
+                pts_y2.push(polarY(th));
+            }
+            pts_y2.push(0);
+            if (t < 0) return pts_y2[0];
+            var idx = Math.min(Math.floor(t * (pts_y2.length-1)), pts_y2.length-1);
+            return pts_y2[idx];
+        },
+        0, 1
+    ], { fillColor: '#f48fb1', fillOpacity: 0.25, strokeWidth: 0 });
+
+    // Full curve dashed overlay
+    brd.create('curve', [
+        function(t) { return polarX(t); },
+        function(t) { return polarY(t); },
+        0, sqrtPi
+    ], { strokeColor: '#880e4f', strokeWidth: 1, dash: 2 });
+
+    // Label origin
+    brd.create('text', [0.15, 0.15, 'O'], { fontSize: 11 });
+    brd.create('text', [3.5, -4.6, 'Drag slider →'], { fontSize: 10, color: '#555' });
+})();
+
+// ============================================================
+// Graph 2: r = k cos θ circle expansion vs region S
+// ============================================================
+(function() {
+    var brd2 = JXG.JSXGraph.initBoard('board2', {
+        boundingbox: [-2, 6, 22, -6],
+        axis: true,
+        grid: false,
+        showCopyright: false,
+        showNavigation: false,
+        pan: { enabled: false },
+        zoom: { enabled: false }
+    });
+
+    // Slider for k
+    var sk = brd2.create('slider', [[0, -5.2], [20, -5.2], [0.5, 3, 20]], {
+        name: 'k', snapWidth: 0.1, label: {fontSize: 12}
+    });
+
+    var sqrtPi = Math.sqrt(Math.PI);
+
+    function r_S(t) {
+        if (t <= 0) return 0;
+        return 3 * Math.sqrt(t) * Math.sin(t * t);
+    }
+
+    // Region S outline
+    brd2.create('curve', [
+        function(t) { return r_S(t) * Math.cos(t); },
+        function(t) { return r_S(t) * Math.sin(t); },
+        0, sqrtPi
+    ], { strokeColor: '#1565c0', strokeWidth: 2, dash: 0 });
+
+    // Circle r = k cos θ: center (k/2, 0), radius k/2
+    // Draw as parametric circle
+    brd2.create('circle', [
+        function() { return [sk.Value() / 2, 0]; },
+        function() { return sk.Value() / 2; }
+    ], { strokeColor: '#2e7d32', strokeWidth: 2, fillColor: '#a5d6a7', fillOpacity: 0.15 });
+
+    // Annotation
+    brd2.create('text', [1, 5.5, function() {
+        return 'k = ' + sk.Value().toFixed(1) + ', circle center = (' + (sk.Value()/2).toFixed(1) + ', 0), radius = ' + (sk.Value()/2).toFixed(1);
+    }], { fontSize: 10, color: '#2e7d32' });
+
+    brd2.create('text', [1, 4.8, 'Blue dashed = boundary of region S'], { fontSize: 10, color: '#1565c0' });
+    brd2.create('text', [1, 4.2, 'As k→∞: circle center→∞ (right), radius→∞'], { fontSize: 10, color: '#555' });
+})();
+</script>
+
+<!-- ===================================================== -->
+<!-- SECTION 3 — SETUP & THEORY FOR EACH PART              -->
+<!-- ===================================================== -->
+<div class="part-header page-break">Section 3 — FRQ Setup: The Curve and Region S</div>
+
+<div class="frq-box">
+    <div class="frq-label">2019 AP CALCULUS BC FREE RESPONSE #2 — Original Problem</div>
+    <p>The polar curve is defined by</p>
+    \[ r(\theta) = 3\sqrt{\theta}\,\sin(\theta^2), \quad 0 \le \theta \le \sqrt{\pi} \]
+    <p>Let \(S\) be the region in the first and second quadrants bounded by the curve and the origin.</p>
+    <p><em>Parts (a)–(d) follow.</em></p>
+</div>
+
+<div class="concept-box">
+    <div class="title">Understanding \(r(\theta) = 3\sqrt{\theta}\,\sin(\theta^2)\)</div>
+    <ul style="margin:6px 0 6px 20px;line-height:1.8;">
+        <li><strong>At \(\theta = 0\):</strong> \(r = 3\sqrt{0}\cdot\sin(0) = 0\). The curve starts at the origin.</li>
+        <li><strong>Sign of \(r\):</strong> \(\sqrt{\theta} \ge 0\) always. \(\sin(\theta^2)\) is positive for \(0 &lt; \theta^2 &lt; \pi\), i.e., \(0 &lt; \theta &lt; \sqrt{\pi}\). So \(r \ge 0\) on the entire domain — the curve stays in the upper half-plane \(y \ge 0\).</li>
+        <li><strong>At \(\theta = \sqrt{\pi}\):</strong> \(r = 3\sqrt{\sqrt{\pi}}\cdot\sin((\sqrt{\pi})^2) = 3\pi^{1/4}\cdot\sin(\pi) = 0\). The curve returns to the origin, enclosing region S.</li>
+    </ul>
+    <p>Region S is a petal-like enclosed area. The curve rises from the origin, sweeps through angles \(0\) to \(\sqrt{\pi}\), and closes back at the origin.</p>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 4 — PART (a): AREA                            -->
+<!-- ===================================================== -->
+<div class="part-header">Part (a) — Area of Region S</div>
+
+<div class="frq-box">
+    <div class="frq-label">PART (a)</div>
+    <p>Find the area of region \(S\).</p>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Solution: Area of S</div>
+    <span class="concept-tag">Polar Area Formula</span>
+    <span class="concept-tag">U-Substitution</span>
+    <span class="concept-tag">Half-Angle Identity</span>
+
+    <div class="solution">
+        <div class="solution-step">
+            <strong>Step 1 — Apply the polar area formula.</strong>
+            \[ A = \frac{1}{2}\int_0^{\sqrt{\pi}} \bigl[r(\theta)\bigr]^2\,d\theta = \frac{1}{2}\int_0^{\sqrt{\pi}} \Bigl(3\sqrt{\theta}\,\sin(\theta^2)\Bigr)^2 d\theta \]
+            \[ = \frac{1}{2}\int_0^{\sqrt{\pi}} 9\theta\,\sin^2(\theta^2)\,d\theta = \frac{9}{2}\int_0^{\sqrt{\pi}} \theta\,\sin^2(\theta^2)\,d\theta \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 2 — Substitution \(u = \theta^2\).</strong>
+            Let \(u = \theta^2\), so \(du = 2\theta\,d\theta\), hence \(\theta\,d\theta = \tfrac{du}{2}\).
+            <br>Limits: \(\theta = 0 \Rightarrow u = 0\); \(\theta = \sqrt{\pi} \Rightarrow u = \pi\).
+            \[ A = \frac{9}{2}\int_0^{\pi} \sin^2(u)\cdot\frac{du}{2} = \frac{9}{4}\int_0^{\pi}\sin^2(u)\,du \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 3 — Half-angle identity.</strong>
+            \[ \sin^2(u) = \frac{1 - \cos(2u)}{2} \]
+            \[ A = \frac{9}{4}\int_0^{\pi}\frac{1 - \cos(2u)}{2}\,du = \frac{9}{8}\int_0^{\pi}\bigl(1 - \cos(2u)\bigr)\,du \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 4 — Evaluate.</strong>
+            \[ \int_0^{\pi}\bigl(1 - \cos(2u)\bigr)\,du = \Bigl[u - \frac{\sin(2u)}{2}\Bigr]_0^{\pi} = \pi - \frac{\sin(2\pi)}{2} - \left(0 - \frac{\sin 0}{2}\right) = \pi \]
+            (since \(\sin(2\pi) = 0\) and \(\sin(0) = 0\))
+        </div>
+        <div class="solution-step">
+            <strong>Step 5 — Final answer.</strong>
+            \[ A = \frac{9}{8}\cdot\pi \]
+        </div>
+    </div>
+
+    <div class="green-box">
+        \(\displaystyle A = \frac{9\pi}{8} \approx 3.534\)
+    </div>
+    <p class="note-aside">Verification: numerically, \(\tfrac{9}{2}\int_0^{\sqrt\pi}\theta\sin^2(\theta^2)\,d\theta \approx 3.534\). Check.</p>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 5 — PART (b): AVERAGE DISTANCE                -->
+<!-- ===================================================== -->
+<div class="part-header">Part (b) — Average Distance from the Origin</div>
+
+<div class="frq-box">
+    <div class="frq-label">PART (b)</div>
+    <p>Find the average distance from the origin of a point on the curve \(r = r(\theta)\), for \(0 \le \theta \le \sqrt{\pi}\).</p>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Solution: Average Distance</div>
+    <span class="concept-tag">Average Value in Polar</span>
+    <span class="concept-tag">U-Substitution</span>
+
+    <div class="solution">
+        <div class="solution-step">
+            <strong>Step 1 — Average value formula.</strong>
+            The average of \(r(\theta)\) over \([0, \sqrt{\pi}]\):
+            \[ \bar{r} = \frac{1}{\sqrt{\pi} - 0}\int_0^{\sqrt{\pi}} r(\theta)\,d\theta = \frac{1}{\sqrt{\pi}}\int_0^{\sqrt{\pi}} 3\sqrt{\theta}\,\sin(\theta^2)\,d\theta \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 2 — Substitution \(u = \theta^2\).</strong>
+            \(du = 2\theta\,d\theta\), \(\theta\,d\theta = du/2\). Also \(\sqrt{\theta} = u^{1/2}/\theta\)?
+            <br><em>Careful:</em> rewrite \(3\sqrt{\theta} = 3\theta^{1/2}\). With \(u=\theta^2\), \(\theta = u^{1/2}\), so \(\theta^{1/2} = u^{1/4}\). And \(d\theta = du/(2\theta) = du/(2u^{1/2})\).
+            \[ \int_0^{\sqrt{\pi}} 3\theta^{1/2}\sin(\theta^2)\,d\theta = \int_0^{\pi} 3u^{1/4}\sin(u)\cdot\frac{du}{2u^{1/2}} = \frac{3}{2}\int_0^{\pi}u^{-1/4}\sin(u)\,du \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 3 — This integral has no closed form in elementary functions.</strong>
+            The AP exam asks you to <em>write</em> the integral, not evaluate it analytically. The answer to Part (b) is expressed as:
+            \[ \bar{r} = \frac{1}{\sqrt{\pi}}\int_0^{\sqrt{\pi}} 3\sqrt{\theta}\,\sin(\theta^2)\,d\theta \]
+            <strong>Numerical evaluation:</strong> The integral \(\int_0^{\sqrt\pi}3\sqrt\theta\sin(\theta^2)\,d\theta \approx 2.771\).
+        </div>
+    </div>
+
+    <div class="green-box">
+        \(\displaystyle \bar{r} = \frac{1}{\sqrt{\pi}}\int_0^{\sqrt{\pi}} 3\sqrt{\theta}\,\sin(\theta^2)\,d\theta \approx \frac{2.771}{\sqrt{\pi}} \approx 1.563\)
+    </div>
+    <p class="note-aside">On the AP exam: full credit for writing the correct integral expression + a calculator decimal. No symbolic antiderivative needed.</p>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 6 — PART (c): DIVIDING LINE                   -->
+<!-- ===================================================== -->
+<div class="part-header">Part (c) — Line Through Origin Dividing S Equally</div>
+
+<div class="frq-box">
+    <div class="frq-label">PART (c)</div>
+    <p>There is a line \(y = mx\) through the origin with slope \(m > 0\) that divides region \(S\) into two regions of equal area. Write, but do not solve, an equation involving one or more integrals whose solution gives the value of \(m\).</p>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Solution: Setting Up the Equal-Area Equation</div>
+    <span class="concept-tag">Polar Area</span>
+    <span class="concept-tag">Angle Conversion</span>
+
+    <div class="solution">
+        <div class="solution-step">
+            <strong>Step 1 — Translate slope \(m\) to angle \(\theta_0\).</strong>
+            The line \(y = mx\) through the origin corresponds to angle \(\theta_0 = \arctan(m)\). This line divides \([0, \sqrt{\pi}]\) into two sub-intervals: \([0,\, \theta_0]\) and \([\theta_0,\, \sqrt{\pi}]\).
+        </div>
+        <div class="solution-step">
+            <strong>Step 2 — Area of the lower sub-region (from \(0\) to \(\theta_0\)).</strong>
+            \[ A_1 = \frac{1}{2}\int_0^{\theta_0} \bigl[r(\theta)\bigr]^2\,d\theta = \frac{1}{2}\int_0^{\arctan m} 9\theta\sin^2(\theta^2)\,d\theta \]
+        </div>
+        <div class="solution-step">
+            <strong>Step 3 — Equal area condition.</strong>
+            We want \(A_1 = \tfrac{1}{2}\cdot A_S = \tfrac{1}{2}\cdot\tfrac{9\pi}{8} = \tfrac{9\pi}{16}\).
+            \[ \frac{1}{2}\int_0^{\arctan m} 9\theta\sin^2(\theta^2)\,d\theta = \frac{1}{2}\cdot\frac{9\pi}{8} \]
+        </div>
+    </div>
+
+    <div class="green-box" style="font-size:10.5pt;">
+        \[\frac{1}{2}\int_0^{\arctan m} 9\theta\sin^2(\theta^2)\,d\theta = \frac{9\pi}{16}\]
+        <br>
+        <span style="font-size:9pt;font-weight:normal;color:#333;">Equivalently: \(\displaystyle\int_0^{\arctan m}\theta\sin^2(\theta^2)\,d\theta = \frac{\pi}{8}\)</span>
+    </div>
+    <p class="note-aside">You would use a calculator (or the substitution from Part a) to solve for \(m \approx \tan(\theta_0)\) numerically. The AP exam awards full credit for the correct setup equation.</p>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 7 — PART (d): LIMIT                           -->
+<!-- ===================================================== -->
+<div class="part-header page-break">Part (d) — Limit of A(k) as k &rarr; &infin;</div>
+
+<div class="frq-box">
+    <div class="frq-label">PART (d)</div>
+    <p>For each \(k > 0\), let \(A(k)\) be the area of the region inside the curve \(r = k\cos\theta\) and also inside region \(S\). Find \(\displaystyle\lim_{k\to\infty} A(k)\).</p>
+</div>
+
+<div class="concept-box">
+    <div class="title">Key Insight: What is \(r = k\cos\theta\)?</div>
+    <p>Recall from Section 1.5: multiplying \(r = k\cos\theta\) by \(r\) gives \(r^2 = kr\cos\theta\), so \(x^2 + y^2 = kx\), which is:</p>
+    \[ \left(x - \frac{k}{2}\right)^2 + y^2 = \left(\frac{k}{2}\right)^2 \]
+    <p>This is a <strong>circle</strong> with:</p>
+    <ul style="margin:6px 0 6px 20px;">
+        <li>Center: \(\left(\dfrac{k}{2},\; 0\right)\) — on the positive \(x\)-axis</li>
+        <li>Radius: \(\dfrac{k}{2}\)</li>
+    </ul>
+    <p>As \(k\) increases: the center moves right toward \(+\infty\) and the radius grows. But the circle always passes through the origin (since it's centered at \((k/2, 0)\) with radius \(k/2\)).</p>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Solution: \(\lim_{k\to\infty} A(k)\)</div>
+    <span class="concept-tag">Circle \(r = k\cos\theta\)</span>
+    <span class="concept-tag">Geometric Limit</span>
+    <span class="concept-tag">Containment Argument</span>
+
+    <div class="solution">
+        <div class="solution-step">
+            <strong>Step 1 — Analyze the circle's intersection with region S.</strong>
+            Region S lies in the upper half-plane (\(y \ge 0\), since \(r \ge 0\) and \(0 \le \theta \le \sqrt{\pi} \approx 1.77\)). The circle \(r = k\cos\theta\) exists where \(r \ge 0\), i.e., \(\cos\theta \ge 0\), meaning \(-\pi/2 \le \theta \le \pi/2\). So the circle lives in the right half-plane (\(x \ge 0\)).
+        </div>
+        <div class="solution-step">
+            <strong>Step 2 — For any fixed point in S, it is eventually inside the circle.</strong>
+            A point \(P = (r_0, \theta_0)\) in region S lies inside the circle \(r = k\cos\theta\) when:
+            \[ r_0 < k\cos\theta_0 \iff \frac{r_0}{\cos\theta_0} < k \]
+            (assuming \(\cos\theta_0 > 0\), i.e., \(\theta_0 < \pi/2\))
+            <br>For any fixed \(P\) with \(\theta_0 < \pi/2\), this holds for all \(k > r_0/\cos\theta_0\). So as \(k\to\infty\), every point of S with \(\theta < \pi/2\) is eventually captured.
+        </div>
+        <div class="solution-step">
+            <strong>Step 3 — What about the part of S near \(\theta = \pi/2\)?</strong>
+            Since \(\cos(\pi/2) = 0\), the condition \(r_0 < k\cos\theta_0\) fails as \(\theta_0 \to \pi/2\). However, examine \(r(\pi/2)\): \(r(\pi/2) = 3\sqrt{\pi/2}\sin(\pi^2/4)\). This is a definite positive number — but the area near any single angle value \(\theta = \pi/2\) has <em>zero measure</em> (a set of measure zero contributes 0 to the integral).
+            <br>More carefully: for any \(\varepsilon > 0\), the sub-region of S with \(\theta > \pi/2 - \varepsilon\) has area that can be made arbitrarily small. Since the circle captures all of S with \(\theta < \pi/2\), and since region S has measure zero on the boundary, the circle captures all of S in the limit.
+        </div>
+        <div class="solution-step">
+            <strong>Step 4 — Monotone convergence.</strong>
+            \(A(k)\) is non-decreasing in \(k\) (larger circle captures more of S), bounded above by the area of S. By the Monotone Convergence Theorem, the limit exists:
+            \[ \lim_{k\to\infty}A(k) = A(S) = \frac{9\pi}{8} \]
+        </div>
+    </div>
+
+    <div class="green-box">
+        \(\displaystyle\lim_{k\to\infty} A(k) = \frac{9\pi}{8}\)
+    </div>
+
+    <div class="concept-box" style="margin-top:10px;">
+        <div class="title">Geometric Intuition (Visualization 2 above)</div>
+        <p>As you drag the \(k\) slider in Visualization 2: the green circle grows to the right, eventually swallowing the entire region S. At \(k = \infty\), the circle is infinite — it contains all of S. The limiting area equals the full area of S.</p>
+        <p><strong>Why doesn't the circle capture the part of S near the \(y\)-axis?</strong> It does — eventually! For any point at angle \(\theta_0 = 85°\) (close to 90°), choose \(k \gg r_0/\cos(85°)\). The circle center is far to the right but the radius is enormous — it wraps back to engulf even near-vertical points. The only true exception would be points <em>exactly</em> on the \(y\)-axis (\(\theta = \pi/2\) exactly), which form a line of zero area.</p>
+    </div>
+</div>
+
+<!-- ===================================================== -->
+<!-- SECTION 8 — SUMMARY TABLE                             -->
+<!-- ===================================================== -->
+<div class="part-header page-break">Section 4 — Summary: All Four Parts at a Glance</div>
+
+<table style="width:100%;border-collapse:collapse;font-size:10pt;margin:10px 0;">
+    <tr style="border-bottom:2px solid var(--color-primary);">
+        <th style="padding:6px 8px;text-align:left;color:var(--color-primary);width:8%;">Part</th>
+        <th style="padding:6px 8px;text-align:left;color:var(--color-primary);width:27%;">What is Asked</th>
+        <th style="padding:6px 8px;text-align:left;color:var(--color-primary);width:35%;">Key Formula / Setup</th>
+        <th style="padding:6px 8px;text-align:left;color:var(--color-primary);width:30%;">Answer</th>
+    </tr>
+    <tr style="border-bottom:1px solid #ddd;">
+        <td style="padding:6px 8px;font-weight:bold;">(a)</td>
+        <td style="padding:6px 8px;">Area of S</td>
+        <td style="padding:6px 8px;">\(\frac{1}{2}\int_0^{\sqrt\pi}9\theta\sin^2(\theta^2)\,d\theta\)</td>
+        <td style="padding:6px 8px;color:var(--color-final-answer);font-weight:bold;">\(\dfrac{9\pi}{8} \approx 3.534\)</td>
+    </tr>
+    <tr style="border-bottom:1px solid #ddd;">
+        <td style="padding:6px 8px;font-weight:bold;">(b)</td>
+        <td style="padding:6px 8px;">Average distance from origin</td>
+        <td style="padding:6px 8px;">\(\frac{1}{\sqrt\pi}\int_0^{\sqrt\pi}3\sqrt\theta\sin(\theta^2)\,d\theta\)</td>
+        <td style="padding:6px 8px;color:var(--color-final-answer);font-weight:bold;">\(\approx 1.563\) (calculator)</td>
+    </tr>
+    <tr style="border-bottom:1px solid #ddd;">
+        <td style="padding:6px 8px;font-weight:bold;">(c)</td>
+        <td style="padding:6px 8px;">Equation for \(m\) (equal-area line)</td>
+        <td style="padding:6px 8px;">\(\frac{1}{2}\int_0^{\arctan m}9\theta\sin^2(\theta^2)\,d\theta = \frac{9\pi}{16}\)</td>
+        <td style="padding:6px 8px;color:var(--color-final-answer);font-weight:bold;">Write integral equation (do not solve)</td>
+    </tr>
+    <tr>
+        <td style="padding:6px 8px;font-weight:bold;">(d)</td>
+        <td style="padding:6px 8px;">\(\lim_{k\to\infty}A(k)\)</td>
+        <td style="padding:6px 8px;">Circle \(r=k\cos\theta\) expands to capture all of S</td>
+        <td style="padding:6px 8px;color:var(--color-final-answer);font-weight:bold;">\(\dfrac{9\pi}{8}\)</td>
+    </tr>
+</table>
+
+<!-- ===================================================== -->
+<!-- SECTION 9 — YOUR TURN: PRACTICE PROBLEMS              -->
+<!-- ===================================================== -->
+<div class="part-header">Section 5 — Your Turn: Practice Problems</div>
+
+<p class="directions">Complete all problems. Show all work. Calculators permitted for numerical evaluation.</p>
+
+<div class="problem">
+    <span class="q-num">1.</span>
+    <strong>Coordinate Conversion.</strong> Convert the polar curve \(r = 4\sin\theta\) to Cartesian form and identify the shape. State the center and radius.
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">2.</span>
+    <strong>Area Formula Derivation Check.</strong> Using the sector wedge argument, explain in your own words why the area of a polar region is \(\frac{1}{2}\int_\alpha^\beta r^2\,d\theta\) and not simply \(\int_\alpha^\beta r\,d\theta\). (Hint: compare to the area of a triangle vs. the length of its base.)
+    <div class="work-space" style="min-height:140px;"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">3.</span>
+    <strong>Area of a Rose Petal.</strong> Find the area enclosed by one petal of \(r = 2\cos(3\theta)\). (One petal spans \(-\pi/6 \le \theta \le \pi/6\).)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem page-break">
+    <span class="q-num">4.</span>
+    <strong>FRQ Warm-Up: Substitution Practice.</strong> Evaluate \(\displaystyle\int_0^{\sqrt{\pi}} \theta\sin(\theta^2)\,d\theta\) using the substitution \(u = \theta^2\).
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">5.</span>
+    <strong>Average Value.</strong> Let \(r(\theta) = \sin\theta\), \(0 \le \theta \le \pi\). Find the average value of \(r\) over this interval. What does this represent geometrically?
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">6.</span>
+    <strong>Circle Identity.</strong> Prove that \(r = 6\cos\theta\) is a circle. State its center, radius, and write the Cartesian equation.
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">7.</span>
+    <strong>Part (d) Extension.</strong> Suppose instead the region was bounded by \(r(\theta) = 2\theta\), \(0 \le \theta \le \pi\). If we define \(B(k)\) as the area inside \(r = k\cos\theta\) and inside this new region, what would \(\lim_{k\to\infty} B(k)\) equal? Justify without computing.
+    <div class="work-space" style="min-height:140px;"></div>
+</div>
+
+<!-- ===================================================== -->
+<!-- FOOTER                                                -->
+<!-- ===================================================== -->
+<div class="footer">
+    Created by Newton School &mdash; 2026-05-10 &copy; Copyright
+</div>
+
+</div><!-- /page -->
+</body>
+</html>

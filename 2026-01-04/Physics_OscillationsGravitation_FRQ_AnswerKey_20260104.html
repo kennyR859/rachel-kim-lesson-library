@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscillations & Gravitation FRQ - Answer Key</title>
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            font-size: 10pt;
+            line-height: 1.5;
+            padding: 0.5in;
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: white;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+        }
+        .school-name {
+            font-size: 24pt;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #1a1a2e;
+        }
+        .subject-tag {
+            display: inline-block;
+            background: transparent;
+            border: 2px solid #8b0000;
+            color: #8b0000;
+            padding: 3px 15px;
+            font-weight: bold;
+            margin: 8px 0;
+            font-size: 10pt;
+        }
+        h1 {
+            font-size: 14pt;
+            margin: 10px 0;
+            color: #333;
+        }
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 10px;
+            font-size: 11pt;
+        }
+        .problem-header {
+            background: transparent;
+            border: 2px solid #8b0000;
+            padding: 8px 15px;
+            margin: 20px 0 15px 0;
+            font-weight: bold;
+            font-size: 12pt;
+            color: #8b0000;
+        }
+        .solution-section {
+            margin: 15px 0;
+            padding: 12px;
+            border-left: 3px solid #8b0000;
+        }
+        .part-label {
+            font-weight: bold;
+            color: #8b0000;
+            font-size: 11pt;
+            margin-bottom: 8px;
+        }
+        .solution-text {
+            margin: 8px 0;
+        }
+        .formula-box {
+            background: transparent;
+            border: 2px solid #8b0000;
+            padding: 10px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .derivation {
+            margin: 10px 0 10px 15px;
+            padding: 8px;
+            border-left: 2px solid #666;
+        }
+        .note {
+            font-style: italic;
+            color: #555;
+            margin: 8px 0;
+            padding: 5px 10px;
+            border-left: 2px solid #999;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 9pt;
+            color: #666;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        @media print {
+            body { padding: 0.4in; font-size: 9pt; }
+            * { background: transparent !important; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">ANSWER KEY</div>
+        <h1>Free Response Practice: Oscillations & Gravitation</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-01-04</span>
+        </div>
+    </div>
+
+    <!-- Question 1 Solutions -->
+    <div class="problem-header">Question 1: Physical Pendulum - Solutions</div>
+
+    <div class="solution-section">
+        <div class="part-label">(a) Free-body diagram:</div>
+        <div class="solution-text">
+            Forces acting on the rod:
+            <ul style="margin-left: 20px;">
+                <li><strong>Weight \(Mg\)</strong> acting downward at the center of mass (distance \(L/2\) from pivot)</li>
+                <li><strong>Pivot force \(\vec{F}_p\)</strong> at the pivot point (reaction force)</li>
+            </ul>
+            The weight creates a restoring torque when the rod is displaced from vertical.
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(b) Equation of motion derivation:</div>
+        <div class="derivation">
+            Torque about the pivot (taking counterclockwise as positive):
+            \[\tau = -Mg\left(\frac{L}{2}\right)\sin\theta\]
+
+            Using \(\tau = I\alpha = I\frac{d^2\theta}{dt^2}\) where \(I = \frac{1}{3}ML^2\):
+            \[\frac{1}{3}ML^2\frac{d^2\theta}{dt^2} = -Mg\frac{L}{2}\sin\theta\]
+
+            Simplifying:
+            \[\frac{d^2\theta}{dt^2} = -\frac{3g}{2L}\sin\theta\]
+
+            For small angles, \(\sin\theta \approx \theta\):
+            <div class="formula-box">
+                \[\frac{d^2\theta}{dt^2} = -\frac{3g}{2L}\theta\]
+            </div>
+            This is the SHM equation with \(\omega^2 = \frac{3g}{2L}\).
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(c) Period of oscillation:</div>
+        <div class="derivation">
+            From \(\omega^2 = \frac{3g}{2L}\):
+            \[\omega = \sqrt{\frac{3g}{2L}}\]
+            \[T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{2L}{3g}}\]
+            <div class="formula-box">
+                \[T = 2\pi\sqrt{\frac{2L}{3g}}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(d) Equivalent simple pendulum length:</div>
+        <div class="derivation">
+            Simple pendulum period: \(T = 2\pi\sqrt{\frac{\ell}{g}}\)
+
+            Setting equal to physical pendulum period:
+            \[2\pi\sqrt{\frac{\ell}{g}} = 2\pi\sqrt{\frac{2L}{3g}}\]
+            \[\frac{\ell}{g} = \frac{2L}{3g}\]
+            <div class="formula-box">
+                \[\ell = \frac{2L}{3}\]
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 2 Solutions -->
+    <div class="problem-header page-break">Question 2: Vertical Spring - Solutions</div>
+
+    <div class="solution-section">
+        <div class="part-label">(a) Equilibrium extension:</div>
+        <div class="derivation">
+            At equilibrium, spring force equals weight:
+            \[kx_{eq} = mg\]
+            \[x_{eq} = \frac{mg}{k} = \frac{(0.50)(10)}{20} = \frac{5}{20}\]
+            <div class="formula-box">
+                \[x_{eq} = 0.25 \text{ m} = 25 \text{ cm}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(b) Oscillation parameters:</div>
+        <div class="derivation">
+            Angular frequency:
+            \[\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{20}{0.50}} = \sqrt{40} = 6.32 \text{ rad/s}\]
+
+            Frequency:
+            \[f = \frac{\omega}{2\pi} = \frac{6.32}{2\pi} = 1.01 \text{ Hz}\]
+
+            Period:
+            \[T = \frac{1}{f} = \frac{2\pi}{\omega} = 0.99 \text{ s} \approx 1.0 \text{ s}\]
+            <div class="formula-box">
+                \[\omega = 6.32 \text{ rad/s}, \quad f = 1.01 \text{ Hz}, \quad T = 0.99 \text{ s}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(c) Position, velocity, and acceleration functions:</div>
+        <div class="derivation">
+            Initial conditions: \(y(0) = A = 0.10\) m (positive downward), \(v(0) = 0\)
+
+            Since released from rest at maximum displacement:
+            \[y(t) = A\cos(\omega t) = 0.10\cos(6.32t) \text{ m}\]
+            \[v(t) = -A\omega\sin(\omega t) = -0.632\sin(6.32t) \text{ m/s}\]
+            \[a(t) = -A\omega^2\cos(\omega t) = -4.0\cos(6.32t) \text{ m/s}^2\]
+            <div class="formula-box">
+                \[y(t) = 0.10\cos(6.32t) \text{ m}\]
+                \[v(t) = -0.632\sin(6.32t) \text{ m/s}\]
+                \[a(t) = -4.0\cos(6.32t) \text{ m/s}^2\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(d) Maximum energies:</div>
+        <div class="derivation">
+            Maximum kinetic energy (at equilibrium, \(y = 0\)):
+            \[K_{max} = \frac{1}{2}mv_{max}^2 = \frac{1}{2}(0.50)(0.632)^2 = 0.10 \text{ J}\]
+
+            Maximum elastic potential energy (at \(y = \pm A\)):
+            \[U_{max} = \frac{1}{2}kA^2 = \frac{1}{2}(20)(0.10)^2 = 0.10 \text{ J}\]
+            <div class="formula-box">
+                \[K_{max} = U_{max} = 0.10 \text{ J}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(e) Position for half maximum speed:</div>
+        <div class="derivation">
+            Using energy conservation:
+            \[\frac{1}{2}kA^2 = \frac{1}{2}kx^2 + \frac{1}{2}mv^2\]
+
+            When \(v = v_{max}/2\):
+            \[\frac{1}{2}kA^2 = \frac{1}{2}kx^2 + \frac{1}{2}m\left(\frac{v_{max}}{2}\right)^2\]
+
+            Since \(\frac{1}{2}mv_{max}^2 = \frac{1}{2}kA^2\):
+            \[kA^2 = kx^2 + \frac{1}{4}kA^2\]
+            \[x^2 = \frac{3}{4}A^2\]
+            <div class="formula-box">
+                \[x = \pm\frac{\sqrt{3}}{2}A \approx \pm 0.866A\]
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 3 Solutions -->
+    <div class="problem-header page-break">Question 3: Binary Star System - Solutions</div>
+
+    <div class="solution-section">
+        <div class="part-label">(a) Distances from center of mass:</div>
+        <div class="derivation">
+            By definition of center of mass:
+            \[m_1 r_1 = m_2 r_2\]
+            \[r_1 + r_2 = d\]
+
+            Solving:
+            \[r_1 = \frac{m_2}{m_1 + m_2}d, \quad r_2 = \frac{m_1}{m_1 + m_2}d\]
+            <div class="formula-box">
+                \[r_1 = \frac{m_2 d}{m_1 + m_2}, \quad r_2 = \frac{m_1 d}{m_1 + m_2}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(b) Orbital period derivation:</div>
+        <div class="derivation">
+            For star 1, gravitational force provides centripetal force:
+            \[\frac{Gm_1 m_2}{d^2} = \frac{m_1 v_1^2}{r_1} = m_1 \omega^2 r_1\]
+
+            Since both stars have the same angular velocity \(\omega = 2\pi/T\):
+            \[\frac{Gm_2}{d^2} = \omega^2 r_1 = \omega^2 \cdot \frac{m_2 d}{m_1 + m_2}\]
+
+            \[\omega^2 = \frac{G(m_1 + m_2)}{d^3}\]
+
+            \[T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{d^3}{G(m_1 + m_2)}}\]
+            <div class="formula-box">
+                \[T = 2\pi\sqrt{\frac{d^3}{G(m_1 + m_2)}}\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(c) Orbital speeds:</div>
+        <div class="derivation">
+            \[v_1 = \omega r_1 = \frac{2\pi r_1}{T} = \frac{m_2}{m_1 + m_2}\sqrt{\frac{G(m_1 + m_2)}{d}}\]
+            \[v_2 = \omega r_2 = \frac{2\pi r_2}{T} = \frac{m_1}{m_1 + m_2}\sqrt{\frac{G(m_1 + m_2)}{d}}\]
+            <div class="formula-box">
+                \[v_1 = m_2\sqrt{\frac{G}{d(m_1 + m_2)}}, \quad v_2 = m_1\sqrt{\frac{G}{d(m_1 + m_2)}}\]
+            </div>
+            <div class="note">Note: \(m_1 v_1 = m_2 v_2\) (conservation of momentum about CM)</div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(d) Total mechanical energy:</div>
+        <div class="derivation">
+            Total KE:
+            \[K = \frac{1}{2}m_1 v_1^2 + \frac{1}{2}m_2 v_2^2 = \frac{Gm_1 m_2}{2d}\cdot\frac{m_2 + m_1}{m_1 + m_2} = \frac{Gm_1 m_2}{2d}\]
+
+            Gravitational PE:
+            \[U = -\frac{Gm_1 m_2}{d}\]
+
+            Total energy:
+            <div class="formula-box">
+                \[E = K + U = \frac{Gm_1 m_2}{2d} - \frac{Gm_1 m_2}{d} = -\frac{Gm_1 m_2}{2d}\]
+            </div>
+            <div class="note">The system is bound (E < 0), with K = -U/2 as expected for circular orbits.</div>
+        </div>
+    </div>
+
+    <!-- Question 4 Solutions -->
+    <div class="problem-header page-break">Question 4: Coupled Oscillators - Solutions</div>
+
+    <div class="solution-section">
+        <div class="part-label">(a) Free-body diagrams:</div>
+        <div class="solution-text">
+            <strong>Block 1:</strong>
+            <ul style="margin-left: 20px;">
+                <li>Left spring: Force \(-kx_1\) (pulls left if \(x_1 > 0\))</li>
+                <li>Middle spring: Force \(-k(x_1 - x_2)\) (depends on relative displacement)</li>
+            </ul>
+            <strong>Block 2:</strong>
+            <ul style="margin-left: 20px;">
+                <li>Middle spring: Force \(k(x_1 - x_2)\) (opposite to block 1)</li>
+                <li>Right spring: Force \(-kx_2\) (pulls left if \(x_2 > 0\))</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(b) Equations of motion:</div>
+        <div class="derivation">
+            For block 1:
+            \[m\ddot{x}_1 = -kx_1 - k(x_1 - x_2) = -2kx_1 + kx_2\]
+
+            For block 2:
+            \[m\ddot{x}_2 = k(x_1 - x_2) - kx_2 = kx_1 - 2kx_2\]
+            <div class="formula-box">
+                \[m\ddot{x}_1 = -2kx_1 + kx_2\]
+                \[m\ddot{x}_2 = kx_1 - 2kx_2\]
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(c) Symmetric mode (\(x_1 = x_2 = x\)):</div>
+        <div class="derivation">
+            Substituting into equation of motion:
+            \[m\ddot{x} = -2kx + kx = -kx\]
+
+            This gives SHM with:
+            <div class="formula-box">
+                \[\omega_1 = \sqrt{\frac{k}{m}}\]
+            </div>
+            <div class="note">Both blocks move together in phase; middle spring doesn't stretch.</div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(d) Antisymmetric mode (\(x_1 = -x_2 = x\)):</div>
+        <div class="derivation">
+            Substituting \(x_1 = x\), \(x_2 = -x\):
+            \[m\ddot{x} = -2kx + k(-x) = -3kx\]
+
+            This gives SHM with:
+            <div class="formula-box">
+                \[\omega_2 = \sqrt{\frac{3k}{m}}\]
+            </div>
+            <div class="note">Blocks move in opposite directions; middle spring compressed/stretched by \(2x\).</div>
+        </div>
+    </div>
+
+    <div class="solution-section">
+        <div class="part-label">(e) Initial conditions and subsequent motion:</div>
+        <div class="derivation">
+            Initial conditions: \(x_1(0) = A\), \(x_2(0) = 0\), \(\dot{x}_1(0) = \dot{x}_2(0) = 0\)
+
+            Express as sum of normal modes:
+            \[x_1 = \frac{A}{2}(\text{symmetric}) + \frac{A}{2}(\text{antisymmetric})\]
+            \[x_2 = \frac{A}{2}(\text{symmetric}) - \frac{A}{2}(\text{antisymmetric})\]
+
+            <strong>Qualitative description:</strong>
+            <ul style="margin-left: 20px; margin-top: 8px;">
+                <li>Energy oscillates back and forth between the two blocks</li>
+                <li>When block 1 is at rest, block 2 has maximum amplitude (and vice versa)</li>
+                <li>This is called "beat" phenomenon in coupled oscillators</li>
+                <li>Beat frequency: \(\omega_{beat} = |\omega_2 - \omega_1| = \sqrt{k/m}(\sqrt{3} - 1)\)</li>
+            </ul>
+            <div class="formula-box">
+                The motion exhibits energy transfer between blocks with period \(T_{beat} = \frac{2\pi}{|\omega_2 - \omega_1|}\)
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-01-04 &copy; Copyright
+    </div>
+</body>
+</html>

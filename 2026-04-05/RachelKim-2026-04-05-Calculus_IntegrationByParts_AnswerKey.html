@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus - Integration by Parts Answer Key</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary: #1a2a4a;
+            --secondary: #2d5016;
+            --ink: #2c2c2c;
+            --border: #d1d5db;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Source Serif 4', 'Times New Roman', Georgia, serif;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 35px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--ink);
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        .school-name {
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--secondary);
+            margin-bottom: 6px;
+        }
+        .answer-key-badge {
+            display: inline-block;
+            padding: 4px 16px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: white;
+            background: var(--secondary);
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-size: 20px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 13px;
+        }
+        .answer-block {
+            margin-bottom: 25px;
+            padding: 18px;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 5px;
+            page-break-inside: avoid;
+        }
+        .problem-header {
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+        .problem-text {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: #444;
+        }
+        .concept-tag {
+            display: inline-block;
+            padding: 2px 8px;
+            font-size: 10px;
+            border: 1px solid #888;
+            border-radius: 10px;
+            margin-right: 6px;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        .solution {
+            margin: 12px 0;
+            padding-left: 15px;
+            border-left: 2px solid #ccc;
+        }
+        .solution-step {
+            margin-bottom: 10px;
+        }
+        .solution-step strong {
+            color: var(--primary);
+        }
+        .final-answer {
+            margin-top: 12px;
+            padding: 10px 15px;
+            border: 2px solid var(--secondary);
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 8px 15px;
+            text-align: center;
+        }
+        th {
+            border: 2px solid var(--ink);
+            font-weight: 700;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            font-size: 11px;
+            color: #666;
+        }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { padding: 20px; }
+            .answer-key-badge { background: #333 !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="answer-key-badge">ANSWER KEY</div>
+        <h1>Integration by Parts: Mixed Problem Types</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-04-05</span>
+        </div>
+    </div>
+
+    <!-- Problem 1 -->
+    <div class="answer-block">
+        <div class="problem-header">Problem 1</div>
+        <div class="problem-text">Evaluate \(\displaystyle\int x \cdot e^{2x} \, dx\)</div>
+        <span class="concept-tag">Basic</span>
+        <span class="concept-tag">Power &times; Exponential</span>
+        <div class="solution">
+            <div class="solution-step">
+                <strong>Step 1:</strong> Choose \(u\) and \(dv\)<br>
+                Let \(u = x\) and \(dv = e^{2x} \, dx\)<br>
+                Then \(du = dx\) and \(v = \dfrac{1}{2}e^{2x}\)
+            </div>
+            <div class="solution-step">
+                <strong>Step 2:</strong> Apply the formula \(\int u \, dv = uv - \int v \, du\)<br>
+                \[\int x \cdot e^{2x} \, dx = x \cdot \frac{1}{2}e^{2x} - \int \frac{1}{2}e^{2x} \, dx\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 3:</strong> Evaluate the remaining integral<br>
+                \[= \frac{x}{2}e^{2x} - \frac{1}{4}e^{2x} + C\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 4:</strong> Factor out common term<br>
+                \[= \frac{e^{2x}}{4}(2x - 1) + C\]
+            </div>
+        </div>
+        <div class="final-answer">
+            \(\dfrac{e^{2x}}{4}(2x - 1) + C\) &nbsp; or &nbsp; \(\dfrac{x}{2}e^{2x} - \dfrac{1}{4}e^{2x} + C\)
+        </div>
+    </div>
+
+    <!-- Problem 2 -->
+    <div class="answer-block">
+        <div class="problem-header">Problem 2</div>
+        <div class="problem-text">Given table values, find \(\displaystyle\int_0^4 x \cdot f'(x) \, dx\) if \(\displaystyle\int_0^4 f(x) \, dx = 8\)</div>
+        <span class="concept-tag">Table Values</span>
+        <span class="concept-tag">AP Style</span>
+        <span class="concept-tag">Definite Integral</span>
+        <div class="solution">
+            <div class="solution-step">
+                <strong>Step 1:</strong> Set up integration by parts<br>
+                Let \(u = x\) and \(dv = f'(x) \, dx\)<br>
+                Then \(du = dx\) and \(v = f(x)\)
+            </div>
+            <div class="solution-step">
+                <strong>Step 2:</strong> Apply the formula<br>
+                \[\int_0^4 x \cdot f'(x) \, dx = \left[x \cdot f(x)\right]_0^4 - \int_0^4 f(x) \, dx\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 3:</strong> Evaluate \([x \cdot f(x)]_0^4\) using table values<br>
+                \[= (4)(-3) - (0)(2) = -12 - 0 = -12\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 4:</strong> Substitute given integral value<br>
+                \[\int_0^4 x \cdot f'(x) \, dx = -12 - 8 = -20\]
+            </div>
+        </div>
+        <div class="final-answer">
+            (A) &minus;20
+        </div>
+    </div>
+
+    <!-- Problem 3 -->
+    <div class="answer-block page-break">
+        <div class="problem-header">Problem 3</div>
+        <div class="problem-text">Evaluate \(\displaystyle\int x^2 \cos(x) \, dx\) using tabular method</div>
+        <span class="concept-tag">Tabular Method</span>
+        <span class="concept-tag">Repeated By Parts</span>
+        <div class="solution">
+            <div class="solution-step">
+                <strong>Step 1:</strong> Set up the tabular method<br>
+                <table>
+                    <tr>
+                        <th>Derivatives of \(x^2\)</th>
+                        <th>Integrals of \(\cos x\)</th>
+                        <th>Sign</th>
+                    </tr>
+                    <tr>
+                        <td>\(x^2\)</td>
+                        <td>\(\cos x\)</td>
+                        <td>+</td>
+                    </tr>
+                    <tr>
+                        <td>\(2x\)</td>
+                        <td>\(\sin x\)</td>
+                        <td>&minus;</td>
+                    </tr>
+                    <tr>
+                        <td>\(2\)</td>
+                        <td>\(-\cos x\)</td>
+                        <td>+</td>
+                    </tr>
+                    <tr>
+                        <td>\(0\)</td>
+                        <td>\(-\sin x\)</td>
+                        <td>&minus;</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="solution-step">
+                <strong>Step 2:</strong> Multiply diagonally with alternating signs<br>
+                \[= (+)(x^2)(\sin x) + (-)(2x)(-\cos x) + (+)(2)(-\sin x)\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 3:</strong> Simplify<br>
+                \[= x^2 \sin x + 2x \cos x - 2\sin x + C\]
+            </div>
+        </div>
+        <div class="final-answer">
+            \(x^2 \sin x + 2x \cos x - 2\sin x + C\)
+        </div>
+    </div>
+
+    <!-- Problem 4 -->
+    <div class="answer-block">
+        <div class="problem-header">Problem 4</div>
+        <div class="problem-text">Evaluate \(\displaystyle\int e^x \sin(x) \, dx\)</div>
+        <span class="concept-tag">Cyclic</span>
+        <span class="concept-tag">Solve for Integral</span>
+        <div class="solution">
+            <div class="solution-step">
+                <strong>Step 1:</strong> First integration by parts<br>
+                Let \(u = e^x\), \(dv = \sin x \, dx\) &nbsp;→&nbsp; \(du = e^x \, dx\), \(v = -\cos x\)<br>
+                \[\int e^x \sin x \, dx = -e^x \cos x + \int e^x \cos x \, dx\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 2:</strong> Second integration by parts on \(\int e^x \cos x \, dx\)<br>
+                Let \(u = e^x\), \(dv = \cos x \, dx\) &nbsp;→&nbsp; \(du = e^x \, dx\), \(v = \sin x\)<br>
+                \[\int e^x \cos x \, dx = e^x \sin x - \int e^x \sin x \, dx\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 3:</strong> Substitute back<br>
+                \[\int e^x \sin x \, dx = -e^x \cos x + e^x \sin x - \int e^x \sin x \, dx\]
+            </div>
+            <div class="solution-step">
+                <strong>Step 4:</strong> Solve for the integral (add \(\int e^x \sin x \, dx\) to both sides)<br>
+                \[2\int e^x \sin x \, dx = e^x(\sin x - \cos x)\]
+                \[\int e^x \sin x \, dx = \frac{e^x}{2}(\sin x - \cos x) + C\]
+            </div>
+        </div>
+        <div class="final-answer">
+            \(\dfrac{e^x}{2}(\sin x - \cos x) + C\) &nbsp; or &nbsp; \(\dfrac{e^x(\sin x - \cos x)}{2} + C\)
+        </div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-04-05 &copy; Copyright
+    </div>
+</body>
+</html>

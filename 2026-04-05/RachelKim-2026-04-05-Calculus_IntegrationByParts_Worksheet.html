@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus - Integration by Parts Worksheet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary: #1a2a4a;
+            --secondary: #2d5016;
+            --ink: #2c2c2c;
+            --border: #d1d5db;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Source Serif 4', 'Times New Roman', Georgia, serif;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 35px;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--ink);
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--primary);
+        }
+        .school-name {
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+        .subject-tag {
+            display: inline-block;
+            padding: 3px 14px;
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .standard {
+            font-size: 12px;
+            color: #555;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+        .formula-box {
+            margin: 20px auto;
+            padding: 15px 25px;
+            border: 2px solid var(--primary);
+            border-radius: 6px;
+            text-align: center;
+            max-width: 500px;
+        }
+        .formula-box .label {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .problem {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            border-left: 4px solid var(--primary);
+            page-break-inside: avoid;
+        }
+        .problem-header {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .problem-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border: 2px solid var(--primary);
+            border-radius: 50%;
+            color: var(--primary);
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .problem-type {
+            font-size: 11px;
+            padding: 3px 10px;
+            border: 1px solid #888;
+            border-radius: 12px;
+            color: #555;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 15px auto;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 10px 20px;
+            text-align: center;
+        }
+        th {
+            border: 2px solid var(--ink);
+            font-family: 'Libre Baskerville', 'Times New Roman', serif;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 14px;
+        }
+        .work-space {
+            min-height: 120px;
+            margin: 15px 0;
+            border: 1px dashed #bbb;
+            border-radius: 4px;
+        }
+        .answer-line-container {
+            margin-top: 15px;
+            text-align: right;
+        }
+        .answer-line {
+            display: inline-block;
+            width: 200px;
+            border-bottom: 2px solid var(--ink);
+            margin-left: 10px;
+        }
+        .mc-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            padding-left: 10px;
+        }
+        .mc-options span {
+            min-width: 120px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            font-size: 11px;
+            color: #666;
+        }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { padding: 20px; }
+            * { background: transparent !important; }
+            .problem { border: 1px solid #666; border-left: 3px solid #333; }
+            .problem-number { border: 2px solid #333; color: #333; }
+            th { border: 2px solid #333; color: #333; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">AP CALCULUS BC</div>
+        <h1>Integration by Parts: Mixed Problem Types</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-04-05</span>
+        </div>
+        <div class="standard"><strong>Standard:</strong> AP Calculus BC Topic 6.11 &ndash; Apply integration by parts to evaluate integrals involving products of functions.</div>
+    </div>
+
+    <div class="formula-box">
+        <div class="label">Integration by Parts Formula</div>
+        \[\int u \, dv = uv - \int v \, du\]
+    </div>
+
+    <!-- Problem 1: Basic -->
+    <div class="problem">
+        <div class="problem-header">
+            <span class="problem-number">1</span>
+            <span class="problem-type">Basic</span>
+        </div>
+        <p>Evaluate the integral:</p>
+        \[\int x \cdot e^{2x} \, dx\]
+        <div class="work-space"></div>
+        <div class="answer-line-container">
+            <strong>Answer:</strong> <span class="answer-line"></span>
+        </div>
+    </div>
+
+    <!-- Problem 2: Table/Given Values (AP Style) -->
+    <div class="problem">
+        <div class="problem-header">
+            <span class="problem-number">2</span>
+            <span class="problem-type">Table Values</span>
+        </div>
+        <p>The function \(f\) has a continuous derivative. The table below gives values of \(f\) and its derivative for \(x = 0\) and \(x = 4\).</p>
+        <table>
+            <tr>
+                <th>\(x\)</th>
+                <th>\(f(x)\)</th>
+                <th>\(f'(x)\)</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>2</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>&minus;3</td>
+                <td>11</td>
+            </tr>
+        </table>
+        <p style="margin-top: 15px;">If \(\displaystyle\int_0^4 f(x) \, dx = 8\), what is the value of \(\displaystyle\int_0^4 x \cdot f'(x) \, dx\) ?</p>
+        <div class="mc-options">
+            <span>(A) &minus;20</span>
+            <span>(B) &minus;13</span>
+            <span>(C) &minus;12</span>
+            <span>(D) &minus;7</span>
+            <span>(E) 36</span>
+        </div>
+        <div class="work-space"></div>
+        <div class="answer-line-container">
+            <strong>Answer:</strong> <span class="answer-line"></span>
+        </div>
+    </div>
+
+    <!-- Problem 3: Tabular Method -->
+    <div class="problem page-break">
+        <div class="problem-header">
+            <span class="problem-number">3</span>
+            <span class="problem-type">Tabular Method</span>
+        </div>
+        <p>Use the tabular method (repeated integration by parts) to evaluate:</p>
+        \[\int x^2 \cos(x) \, dx\]
+        <p style="margin-top: 10px; font-size: 13px; color: #666;"><em>Hint: Set up a table with derivatives of \(x^2\) and integrals of \(\cos(x)\).</em></p>
+        <div class="work-space" style="min-height: 150px;"></div>
+        <div class="answer-line-container">
+            <strong>Answer:</strong> <span class="answer-line"></span>
+        </div>
+    </div>
+
+    <!-- Problem 4: Cyclic -->
+    <div class="problem">
+        <div class="problem-header">
+            <span class="problem-number">4</span>
+            <span class="problem-type">Cyclic</span>
+        </div>
+        <p>Evaluate the integral (note: this requires applying integration by parts twice):</p>
+        \[\int e^x \sin(x) \, dx\]
+        <p style="margin-top: 10px; font-size: 13px; color: #666;"><em>Hint: After applying by parts twice, solve for the original integral algebraically.</em></p>
+        <div class="work-space" style="min-height: 150px;"></div>
+        <div class="answer-line-container">
+            <strong>Answer:</strong> <span class="answer-line"></span>
+        </div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-04-05 &copy; Copyright
+    </div>
+</body>
+</html>

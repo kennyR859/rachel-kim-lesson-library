@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscillations & Gravitation - Free Response</title>
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            font-size: 11pt;
+            line-height: 1.5;
+            padding: 0.5in;
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: white;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+        }
+        .school-name {
+            font-size: 24pt;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #1a1a2e;
+        }
+        .subject-tag {
+            display: inline-block;
+            background: transparent;
+            border: 2px solid #2d5a27;
+            color: #2d5a27;
+            padding: 3px 15px;
+            font-weight: bold;
+            margin: 8px 0;
+            font-size: 10pt;
+        }
+        h1 {
+            font-size: 14pt;
+            margin: 10px 0;
+            color: #333;
+        }
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 10px;
+            font-size: 11pt;
+        }
+        .standard {
+            margin-top: 10px;
+            font-size: 9pt;
+            color: #555;
+            text-align: left;
+            border-left: 3px solid #2d5a27;
+            padding-left: 10px;
+        }
+        .directions {
+            font-style: italic;
+            margin: 15px 0;
+            padding: 10px;
+            border: 1px solid #666;
+            background: transparent;
+        }
+        .frq-problem {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .problem-header {
+            background: transparent;
+            border: 2px solid #333;
+            padding: 8px 15px;
+            margin: 20px 0 15px 0;
+            font-weight: bold;
+            font-size: 12pt;
+        }
+        .problem-number {
+            font-weight: bold;
+            color: #2d5a27;
+            font-size: 12pt;
+        }
+        .problem-text {
+            margin: 10px 0;
+            text-align: justify;
+        }
+        .sub-part {
+            margin: 12px 0 12px 15px;
+        }
+        .sub-part strong {
+            color: #2d5a27;
+        }
+        .work-space {
+            border: 1px solid #999;
+            min-height: 180px;
+            margin: 10px 0;
+            padding: 10px;
+        }
+        .work-space-large {
+            min-height: 250px;
+        }
+        .work-space-xlarge {
+            min-height: 320px;
+        }
+        .diagram-space {
+            border: 1px dashed #666;
+            min-height: 150px;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-style: italic;
+        }
+        .figure-container {
+            text-align: center;
+            margin: 15px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .figure-caption {
+            font-size: 10pt;
+            font-style: italic;
+            margin-top: 8px;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 9pt;
+            color: #666;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        @media print {
+            body { padding: 0.4in; }
+            * { background: transparent !important; }
+            .frq-problem { page-break-inside: avoid; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">AP PHYSICS C: MECHANICS</div>
+        <h1>Free Response Practice: Oscillations & Gravitation</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-01-04</span>
+        </div>
+        <div class="standard">
+            <strong>Standard:</strong> AP Physics C: Mechanics Units 6-7 - Derive equations of motion for SHM systems,
+            apply energy conservation, analyze orbital mechanics using Newton's law of gravitation and Kepler's laws.
+        </div>
+    </div>
+
+    <div class="directions">
+        <strong>Instructions:</strong> Answer all four questions. Show all your work clearly, including any diagrams,
+        equations, and calculations. Partial credit will be awarded for correct reasoning even if the final answer is incorrect.
+        Clearly indicate your final answers with a box or underline.
+    </div>
+
+    <!-- FRQ 1 -->
+    <div class="problem-header">Question 1: Physical Pendulum (15 points)</div>
+    <div class="frq-problem">
+        <div class="problem-text">
+            A uniform rod of mass \(M\) and length \(L\) is pivoted at one end and allowed to swing freely in a vertical plane.
+            The moment of inertia of a uniform rod about one end is \(I = \frac{1}{3}ML^2\).
+        </div>
+
+        <div class="sub-part">
+            <strong>(a)</strong> Draw a free-body diagram of the rod when it makes a small angle \(\theta\) with the vertical.
+            Label all forces acting on the rod.
+            <div class="work-space" style="min-height: 150px;"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(b)</strong> Using the rotational form of Newton's second law \((\tau = I\alpha)\), derive the equation of motion
+            for the rod. Show that for small angles, the motion is simple harmonic.
+            <div class="work-space work-space-large"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(c)</strong> Derive an expression for the period of small oscillations of the rod in terms of \(M\), \(L\), and \(g\).
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(d)</strong> A simple pendulum has a point mass at the end of a massless string of length \(\ell\).
+            Find the length \(\ell\) such that the simple pendulum has the same period as the physical pendulum described above.
+            <div class="work-space"></div>
+        </div>
+    </div>
+
+    <!-- FRQ 2 -->
+    <div class="problem-header page-break">Question 2: Vertical Spring with Damping Concepts (15 points)</div>
+    <div class="frq-problem">
+        <div class="problem-text">
+            A block of mass \(m = 0.50\) kg hangs from a vertical spring with spring constant \(k = 20\) N/m.
+            The block is pulled down 0.10 m from its equilibrium position and released from rest at time \(t = 0\).
+        </div>
+
+        <div class="sub-part">
+            <strong>(a)</strong> Determine the equilibrium extension of the spring from its natural length.
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(b)</strong> Calculate the angular frequency \(\omega\), frequency \(f\), and period \(T\) of the oscillation.
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(c)</strong> Write expressions for the position \(y(t)\), velocity \(v(t)\), and acceleration \(a(t)\) of the block
+            as functions of time. Take the positive direction as downward and measure position from the equilibrium point.
+            <div class="work-space work-space-large"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(d)</strong> Calculate the maximum kinetic energy and maximum potential energy (elastic) of the system during the oscillation.
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(e)</strong> At what position(s) relative to equilibrium does the block have a speed equal to half its maximum speed?
+            Express your answer in terms of the amplitude \(A\).
+            <div class="work-space"></div>
+        </div>
+    </div>
+
+    <!-- FRQ 3 -->
+    <div class="problem-header page-break">Question 3: Binary Star System (15 points)</div>
+    <div class="frq-problem">
+        <div class="problem-text">
+            Two stars of masses \(m_1\) and \(m_2\) orbit their common center of mass in circular orbits.
+            The distance between the two stars is \(d\). Assume \(m_1 > m_2\).
+        </div>
+
+        <div class="figure-container">
+            <svg width="350" height="120" viewBox="0 0 350 120">
+                <!-- Center of mass -->
+                <circle cx="175" cy="60" r="3" fill="black"/>
+                <text x="175" y="85" text-anchor="middle" font-size="11">CM</text>
+                <!-- Star 1 (larger, closer to CM) -->
+                <circle cx="100" cy="60" r="15" fill="none" stroke="black" stroke-width="2"/>
+                <text x="100" y="65" text-anchor="middle" font-size="12">\(m_1\)</text>
+                <!-- Star 2 (smaller, farther from CM) -->
+                <circle cx="280" cy="60" r="10" fill="none" stroke="black" stroke-width="2"/>
+                <text x="280" y="65" text-anchor="middle" font-size="12">\(m_2\)</text>
+                <!-- Distance markers -->
+                <line x1="100" y1="100" x2="280" y2="100" stroke="black" stroke-width="1"/>
+                <line x1="100" y1="95" x2="100" y2="105" stroke="black" stroke-width="1"/>
+                <line x1="280" y1="95" x2="280" y2="105" stroke="black" stroke-width="1"/>
+                <text x="190" y="115" text-anchor="middle" font-size="11">\(d\)</text>
+                <!-- Orbit indicators (dashed) -->
+                <ellipse cx="175" cy="60" rx="75" ry="30" fill="none" stroke="gray" stroke-width="1" stroke-dasharray="5,3"/>
+            </svg>
+            <div class="figure-caption">Figure: Binary star system (not to scale)</div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(a)</strong> Find the distances \(r_1\) and \(r_2\) of each star from the center of mass in terms of \(m_1\), \(m_2\), and \(d\).
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(b)</strong> Show that the gravitational force on each star provides the centripetal force needed for circular motion,
+            and derive an expression for the orbital period \(T\) of the system in terms of \(G\), \(m_1\), \(m_2\), and \(d\).
+            <div class="work-space work-space-xlarge"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(c)</strong> Find expressions for the orbital speeds \(v_1\) and \(v_2\) of each star.
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(d)</strong> Derive an expression for the total mechanical energy of the binary system (kinetic + gravitational potential).
+            <div class="work-space work-space-large"></div>
+        </div>
+    </div>
+
+    <!-- FRQ 4 -->
+    <div class="problem-header page-break">Question 4: Coupled Oscillators (15 points)</div>
+    <div class="frq-problem">
+        <div class="problem-text">
+            Two identical blocks, each of mass \(m\), are connected by three identical springs, each with spring constant \(k\),
+            as shown below. The blocks slide on a frictionless horizontal surface. Let \(x_1\) and \(x_2\) denote the displacements
+            of the left and right blocks from their respective equilibrium positions (positive to the right).
+        </div>
+
+        <div class="figure-container">
+            <svg width="400" height="80" viewBox="0 0 400 80">
+                <!-- Wall left -->
+                <line x1="20" y1="20" x2="20" y2="60" stroke="black" stroke-width="3"/>
+                <line x1="20" y1="20" x2="10" y2="30" stroke="black" stroke-width="1"/>
+                <line x1="20" y1="30" x2="10" y2="40" stroke="black" stroke-width="1"/>
+                <line x1="20" y1="40" x2="10" y2="50" stroke="black" stroke-width="1"/>
+                <line x1="20" y1="50" x2="10" y2="60" stroke="black" stroke-width="1"/>
+                <!-- Spring 1 -->
+                <path d="M 20,40 L 30,40 L 35,30 L 45,50 L 55,30 L 65,50 L 75,30 L 85,50 L 90,40 L 100,40" fill="none" stroke="black" stroke-width="1.5"/>
+                <text x="60" y="20" text-anchor="middle" font-size="10">\(k\)</text>
+                <!-- Block 1 -->
+                <rect x="100" y="25" width="40" height="30" fill="none" stroke="black" stroke-width="2"/>
+                <text x="120" y="45" text-anchor="middle" font-size="11">\(m\)</text>
+                <!-- Spring 2 (middle) -->
+                <path d="M 140,40 L 150,40 L 155,30 L 165,50 L 175,30 L 185,50 L 195,30 L 205,50 L 210,40 L 220,40" fill="none" stroke="black" stroke-width="1.5"/>
+                <text x="180" y="20" text-anchor="middle" font-size="10">\(k\)</text>
+                <!-- Block 2 -->
+                <rect x="220" y="25" width="40" height="30" fill="none" stroke="black" stroke-width="2"/>
+                <text x="240" y="45" text-anchor="middle" font-size="11">\(m\)</text>
+                <!-- Spring 3 -->
+                <path d="M 260,40 L 270,40 L 275,30 L 285,50 L 295,30 L 305,50 L 315,30 L 325,50 L 330,40 L 340,40" fill="none" stroke="black" stroke-width="1.5"/>
+                <text x="300" y="20" text-anchor="middle" font-size="10">\(k\)</text>
+                <!-- Wall right -->
+                <line x1="340" y1="20" x2="340" y2="60" stroke="black" stroke-width="3"/>
+                <line x1="340" y1="20" x2="350" y2="30" stroke="black" stroke-width="1"/>
+                <line x1="340" y1="30" x2="350" y2="40" stroke="black" stroke-width="1"/>
+                <line x1="340" y1="40" x2="350" y2="50" stroke="black" stroke-width="1"/>
+                <line x1="340" y1="50" x2="350" y2="60" stroke="black" stroke-width="1"/>
+                <!-- Labels -->
+                <text x="120" y="70" text-anchor="middle" font-size="10">\(x_1\)</text>
+                <text x="240" y="70" text-anchor="middle" font-size="10">\(x_2\)</text>
+            </svg>
+            <div class="figure-caption">Figure: Two blocks connected by three springs</div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(a)</strong> Draw free-body diagrams for each block, showing all spring forces when both blocks are displaced
+            from equilibrium (\(x_1 > 0\) and \(x_2 > 0\), with \(x_1 > x_2\)).
+            <div class="work-space" style="min-height: 150px;"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(b)</strong> Apply Newton's second law to each block and write the coupled equations of motion.
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(c)</strong> Consider the "symmetric mode" where both blocks move together (\(x_1 = x_2 = x\)).
+            Show that this is a normal mode and find its angular frequency \(\omega_1\).
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(d)</strong> Consider the "antisymmetric mode" where the blocks move in opposite directions with equal magnitude (\(x_1 = -x_2 = x\)).
+            Show that this is also a normal mode and find its angular frequency \(\omega_2\).
+            <div class="work-space"></div>
+        </div>
+
+        <div class="sub-part">
+            <strong>(e)</strong> If block 1 is displaced by amount \(A\) to the right while block 2 remains at equilibrium, and both are released from rest,
+            express the initial conditions in terms of the normal modes. Qualitatively describe the subsequent motion.
+            <div class="work-space work-space-large"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-01-04 &copy; Copyright
+    </div>
+</body>
+</html>

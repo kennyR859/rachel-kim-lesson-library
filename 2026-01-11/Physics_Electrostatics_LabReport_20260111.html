@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP Physics C - Electrostatics Lab Report</title>
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 11pt;
+            line-height: 1.6;
+            padding: 0.5in;
+            max-width: 8.5in;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .school-name { font-size: 14pt; font-weight: bold; letter-spacing: 2px; }
+        .subject-tag { font-size: 10pt; margin: 5px 0; }
+        h1 { font-size: 16pt; margin: 10px 0; }
+        .info { display: flex; justify-content: space-between; margin-top: 10px; font-size: 10pt; }
+        .section { margin: 20px 0; }
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            border-bottom: 1px solid #000;
+            padding-bottom: 3px;
+            margin-bottom: 10px;
+        }
+        .subsection { margin: 15px 0 15px 15px; }
+        .subsection-title { font-weight: bold; margin-bottom: 5px; }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+        th { background: #f0f0f0; font-weight: bold; }
+        .data-table { width: 80%; margin: 15px auto; }
+        .diagram-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        .calculation-box {
+            background: #f9f9f9;
+            border: 1px solid #999;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .calculation-step { margin: 8px 0; }
+        .result-box {
+            background: #e8f5e9;
+            border: 2px solid #2e7d32;
+            padding: 10px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            font-size: 9pt;
+            margin-top: 30px;
+            padding-top: 10px;
+            border-top: 1px solid #999;
+        }
+        ul, ol { margin-left: 25px; }
+        li { margin: 5px 0; }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { padding: 0.3in; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">AP PHYSICS C: Electricity &amp; Magnetism</div>
+        <h1>Lab Report: Electrostatics &mdash; Estimating Electron Count</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Lab Partners:</strong> _______________</span>
+            <span><strong>Date:</strong> 2026-01-11</span>
+        </div>
+    </div>
+
+    <!-- PURPOSE -->
+    <div class="section">
+        <div class="section-title">1. Purpose</div>
+        <p>The purpose of this lab is to estimate the number of free electrons that exist on two negatively charged objects. By charging both objects through conduction (rubbing with bunny fur), measuring their separation distance, and constructing free-body diagrams, the charge on each object can be determined and, hence, the number of extra electrons on each.</p>
+    </div>
+
+    <!-- THEORY -->
+    <div class="section">
+        <div class="section-title">2. Theory &amp; Background</div>
+        <p>When two identical objects are charged by rubbing with fur, they acquire the same sign of charge (negative, as electrons transfer from fur to objects). When suspended by strings, the electrostatic repulsion causes them to separate until equilibrium is reached.</p>
+
+        <div class="subsection">
+            <div class="subsection-title">Key Equations:</div>
+            <ul>
+                <li><strong>Coulomb's Law:</strong> \(F_e = k\frac{q_1 q_2}{r^2} = k\frac{q^2}{r^2}\) (for identical charges)</li>
+                <li><strong>Equilibrium Conditions:</strong> \(\sum F_x = 0\) and \(\sum F_y = 0\)</li>
+                <li><strong>Charge Quantization:</strong> \(q = ne\) where \(e = 1.60 \times 10^{-19}\) C</li>
+                <li><strong>Coulomb's Constant:</strong> \(k = 8.99 \times 10^9 \, \text{N·m}^2/\text{C}^2\)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">Derivation of Charge from Geometry:</div>
+            <p>From the free-body diagram, at equilibrium:</p>
+            <div class="calculation-box">
+                <p>\(\sum F_x = 0: \quad T\sin\theta = F_e = k\frac{q^2}{r^2}\)</p>
+                <p>\(\sum F_y = 0: \quad T\cos\theta = mg\)</p>
+                <p>Dividing: \(\tan\theta = \frac{F_e}{mg} = \frac{kq^2}{mgr^2}\)</p>
+                <p><strong>Solving for q:</strong> \(q = \sqrt{\frac{mgr^2 \tan\theta}{k}}\)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MATERIALS -->
+    <div class="section">
+        <div class="section-title">3. Materials</div>
+        <ul>
+            <li>2 identical lightweight objects (styrofoam cups or pith balls)</li>
+            <li>String (equal lengths)</li>
+            <li>1 stand with horizontal support</li>
+            <li>1 bunny fur (or wool cloth)</li>
+            <li>1 metric ruler (mm precision)</li>
+            <li>1 protractor</li>
+            <li>1 Harvard Trip Beam Balance</li>
+        </ul>
+    </div>
+
+    <!-- PROCEDURE -->
+    <div class="section">
+        <div class="section-title">4. Procedure</div>
+        <ol>
+            <li>"Zero" the Harvard Trip Beam Balance before use.</li>
+            <li>Determine the mass of each object. Record and calculate the average mass.</li>
+            <li>Tie each object to string segments of equal length (L). Attach both strings to the stand so objects hang at the same height and touch when uncharged.</li>
+            <li>Rub both objects vigorously with bunny fur until they visibly separate when allowed to hang freely.</li>
+            <li>Using the protractor and ruler, measure:
+                <ul>
+                    <li>The angle \(\theta\) from vertical</li>
+                    <li>The center-to-center separation distance \(r\)</li>
+                </ul>
+                <em>Note: Due to induction effects, measure distances indirectly if necessary.</em>
+            </li>
+            <li>Construct a free-body diagram for one object.</li>
+            <li>Calculate the charge \(q\) and number of electrons \(n = q/e\).</li>
+            <li>Repeat trials for accuracy.</li>
+        </ol>
+    </div>
+
+    <!-- DATA -->
+    <div class="section page-break">
+        <div class="section-title">5. Data Collection</div>
+
+        <div class="subsection">
+            <div class="subsection-title">5.1 Mass Measurements</div>
+            <table class="data-table">
+                <tr>
+                    <th>Object</th>
+                    <th>Trial 1 (g)</th>
+                    <th>Trial 2 (g)</th>
+                    <th>Trial 3 (g)</th>
+                    <th>Average (g)</th>
+                </tr>
+                <tr>
+                    <td>Object 1</td>
+                    <td>2.45</td>
+                    <td>2.43</td>
+                    <td>2.44</td>
+                    <td>2.44</td>
+                </tr>
+                <tr>
+                    <td>Object 2</td>
+                    <td>2.42</td>
+                    <td>2.44</td>
+                    <td>2.43</td>
+                    <td>2.43</td>
+                </tr>
+                <tr>
+                    <td colspan="4"><strong>Average Mass (both objects)</strong></td>
+                    <td><strong>2.435 g = 2.435 × 10⁻³ kg</strong></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">5.2 String Length</div>
+            <p>String length (L): <strong>25.0 cm = 0.250 m</strong></p>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">5.3 Separation Measurements (After Charging)</div>
+            <table class="data-table">
+                <tr>
+                    <th>Trial</th>
+                    <th>Separation r (cm)</th>
+                    <th>Angle θ (degrees)</th>
+                    <th>sin θ</th>
+                    <th>tan θ</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>4.2</td>
+                    <td>4.8</td>
+                    <td>0.0837</td>
+                    <td>0.0839</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>4.5</td>
+                    <td>5.2</td>
+                    <td>0.0906</td>
+                    <td>0.0910</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>4.0</td>
+                    <td>4.6</td>
+                    <td>0.0802</td>
+                    <td>0.0804</td>
+                </tr>
+                <tr>
+                    <td colspan="1"><strong>Average</strong></td>
+                    <td><strong>4.23 cm</strong></td>
+                    <td><strong>4.87°</strong></td>
+                    <td><strong>0.0848</strong></td>
+                    <td><strong>0.0851</strong></td>
+                </tr>
+            </table>
+            <p><em>Note: Angle θ can also be calculated from geometry: \(\sin\theta = \frac{r/2}{L}\)</em></p>
+        </div>
+    </div>
+
+    <!-- FREE BODY DIAGRAM -->
+    <div class="section">
+        <div class="section-title">6. Free-Body Diagram</div>
+        <div class="diagram-container">
+            <svg width="400" height="320" viewBox="0 0 400 320">
+                <!-- Stand -->
+                <line x1="200" y1="20" x2="200" y2="50" stroke="#000" stroke-width="3"/>
+                <line x1="150" y1="50" x2="250" y2="50" stroke="#000" stroke-width="3"/>
+
+                <!-- Strings -->
+                <line x1="175" y1="50" x2="130" y2="200" stroke="#000" stroke-width="1.5"/>
+                <line x1="225" y1="50" x2="270" y2="200" stroke="#000" stroke-width="1.5"/>
+
+                <!-- Objects (circles) -->
+                <circle cx="130" cy="210" r="15" fill="none" stroke="#000" stroke-width="2"/>
+                <text x="130" y="215" text-anchor="middle" font-size="10">−q</text>
+                <circle cx="270" cy="210" r="15" fill="none" stroke="#000" stroke-width="2"/>
+                <text x="270" y="215" text-anchor="middle" font-size="10">−q</text>
+
+                <!-- Angle markers -->
+                <path d="M 175 50 L 175 80 L 165 75" fill="none" stroke="#666" stroke-width="1"/>
+                <text x="160" y="72" font-size="9">θ</text>
+
+                <!-- Separation r -->
+                <line x1="130" y1="240" x2="270" y2="240" stroke="#000" stroke-width="1" stroke-dasharray="4,2"/>
+                <text x="200" y="255" text-anchor="middle" font-size="10">r</text>
+
+                <!-- FBD for left object -->
+                <text x="50" y="280" font-size="11" font-weight="bold">Free-Body Diagram:</text>
+
+                <!-- FBD arrows -->
+                <circle cx="330" cy="150" r="12" fill="#eee" stroke="#000" stroke-width="2"/>
+                <text x="330" y="154" text-anchor="middle" font-size="9">m</text>
+
+                <!-- Tension arrow -->
+                <line x1="330" y1="138" x2="310" y2="90" stroke="#000" stroke-width="2" marker-end="url(#arrow)"/>
+                <text x="295" y="100" font-size="10" font-weight="bold">T</text>
+
+                <!-- Weight arrow -->
+                <line x1="330" y1="162" x2="330" y2="210" stroke="#000" stroke-width="2" marker-end="url(#arrow)"/>
+                <text x="340" y="195" font-size="10" font-weight="bold">mg</text>
+
+                <!-- Electric force arrow -->
+                <line x1="318" y1="150" x2="270" y2="150" stroke="#000" stroke-width="2" marker-end="url(#arrow)"/>
+                <text x="280" y="145" font-size="10" font-weight="bold">F_e</text>
+
+                <!-- Component breakdown -->
+                <line x1="330" y1="138" x2="330" y2="100" stroke="#666" stroke-width="1" stroke-dasharray="3,2"/>
+                <text x="340" y="115" font-size="9">Tcosθ</text>
+                <line x1="330" y1="138" x2="305" y2="138" stroke="#666" stroke-width="1" stroke-dasharray="3,2"/>
+                <text x="300" y="133" font-size="9">Tsinθ</text>
+
+                <defs>
+                    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                        <path d="M0,0 L0,6 L9,3 z" fill="#000"/>
+                    </marker>
+                </defs>
+            </svg>
+        </div>
+        <div class="subsection">
+            <div class="subsection-title">Equilibrium Equations:</div>
+            <p><strong>x-direction:</strong> \(T\sin\theta = F_e = k\frac{q^2}{r^2}\)</p>
+            <p><strong>y-direction:</strong> \(T\cos\theta = mg\)</p>
+        </div>
+    </div>
+
+    <!-- CALCULATIONS -->
+    <div class="section page-break">
+        <div class="section-title">7. Calculations</div>
+
+        <div class="subsection">
+            <div class="subsection-title">7.1 Given Values</div>
+            <ul>
+                <li>Average mass: \(m = 2.435 \times 10^{-3}\) kg</li>
+                <li>Average separation: \(r = 4.23 \times 10^{-2}\) m</li>
+                <li>Average angle: \(\theta = 4.87°\), \(\tan\theta = 0.0851\)</li>
+                <li>Gravitational acceleration: \(g = 9.80\) m/s²</li>
+                <li>Coulomb's constant: \(k = 8.99 \times 10^9\) N·m²/C²</li>
+                <li>Elementary charge: \(e = 1.60 \times 10^{-19}\) C</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">7.2 Calculating the Charge (q)</div>
+            <div class="calculation-box">
+                <p class="calculation-step"><strong>Step 1:</strong> From equilibrium: \(\tan\theta = \frac{kq^2}{mgr^2}\)</p>
+                <p class="calculation-step"><strong>Step 2:</strong> Solve for \(q^2\):</p>
+                <p>\[q^2 = \frac{mgr^2 \tan\theta}{k}\]</p>
+                <p class="calculation-step"><strong>Step 3:</strong> Substitute values:</p>
+                <p>\[q^2 = \frac{(2.435 \times 10^{-3})(9.80)(4.23 \times 10^{-2})^2(0.0851)}{8.99 \times 10^9}\]</p>
+                <p class="calculation-step"><strong>Step 4:</strong> Calculate numerator:</p>
+                <p>\[\text{Numerator} = (2.435 \times 10^{-3})(9.80)(1.789 \times 10^{-3})(0.0851)\]</p>
+                <p>\[= (2.386 \times 10^{-2})(1.789 \times 10^{-3})(0.0851) = 3.63 \times 10^{-6}\]</p>
+                <p class="calculation-step"><strong>Step 5:</strong> Calculate \(q^2\):</p>
+                <p>\[q^2 = \frac{3.63 \times 10^{-6}}{8.99 \times 10^9} = 4.04 \times 10^{-16} \, \text{C}^2\]</p>
+                <p class="calculation-step"><strong>Step 6:</strong> Calculate \(q\):</p>
+                <p>\[q = \sqrt{4.04 \times 10^{-16}} = 2.01 \times 10^{-8} \, \text{C}\]</p>
+            </div>
+            <div class="result-box">
+                <strong>Charge on each object:</strong> \(q = 2.01 \times 10^{-8}\) C = <strong>20.1 nC</strong>
+            </div>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">7.3 Calculating Number of Electrons (n)</div>
+            <div class="calculation-box">
+                <p class="calculation-step">Using charge quantization: \(q = ne\)</p>
+                <p>\[n = \frac{q}{e} = \frac{2.01 \times 10^{-8}}{1.60 \times 10^{-19}}\]</p>
+                <p>\[n = 1.26 \times 10^{11} \text{ electrons}\]</p>
+            </div>
+            <div class="result-box">
+                <strong>Number of extra electrons:</strong> \(n \approx 1.26 \times 10^{11}\) electrons = <strong>126 billion electrons</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- ERROR ANALYSIS -->
+    <div class="section">
+        <div class="section-title">8. Error Analysis</div>
+
+        <div class="subsection">
+            <div class="subsection-title">8.1 Sources of Error</div>
+            <ol>
+                <li><strong>Measurement uncertainty:</strong> Protractor precision (±0.5°), ruler precision (±1 mm)</li>
+                <li><strong>Charge leakage:</strong> Charge gradually dissipates to air, especially in humid conditions</li>
+                <li><strong>Induction effects:</strong> Nearby objects may induce charge redistribution</li>
+                <li><strong>Air currents:</strong> May cause objects to swing, affecting angle measurements</li>
+                <li><strong>Non-uniform charge distribution:</strong> Charges may not be evenly distributed on objects</li>
+            </ol>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">8.2 Percent Uncertainty Estimate</div>
+            <p>Angle uncertainty: \(\frac{0.5°}{4.87°} \times 100\% \approx 10\%\)</p>
+            <p>Since \(q \propto \sqrt{\tan\theta}\), charge uncertainty ≈ 5%</p>
+            <p>Estimated range: \(q = (2.0 \pm 0.1) \times 10^{-8}\) C</p>
+        </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="section">
+        <div class="section-title">9. Conclusion</div>
+        <p>In this experiment, we successfully estimated the charge and number of excess electrons on two identically charged objects using principles of electrostatics and mechanical equilibrium.</p>
+
+        <div class="subsection">
+            <div class="subsection-title">Key Findings:</div>
+            <ul>
+                <li>The charge on each object was determined to be approximately <strong>20.1 nC</strong> (2.01 × 10⁻⁸ C)</li>
+                <li>This corresponds to approximately <strong>1.26 × 10¹¹ excess electrons</strong> on each object</li>
+                <li>The small angle approximation (\(\tan\theta \approx \sin\theta\)) was valid for our measured angle of ~5°</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <div class="subsection-title">Discussion:</div>
+            <p>The large number of electrons (~126 billion) transferred during the charging process demonstrates that even a modest macroscopic charge involves an enormous number of elementary charges. This is consistent with the extremely small value of the elementary charge (\(e = 1.6 \times 10^{-19}\) C). The experiment successfully applied Coulomb's Law and equilibrium analysis to determine electrostatic quantities.</p>
+        </div>
+    </div>
+
+    <!-- QUESTIONS -->
+    <div class="section">
+        <div class="section-title">10. Post-Lab Questions</div>
+        <ol>
+            <li><strong>Why must the objects have identical charges?</strong><br>
+            <em>Answer: For identical charges, we can use \(F = kq²/r²\) and solve for a single unknown q. Different charges would introduce two unknowns.</em></li>
+            <li><strong>Would this experiment work better on a humid day or dry day? Why?</strong><br>
+            <em>Answer: Dry day. Humidity allows charge to dissipate more quickly through water molecules in air.</em></li>
+            <li><strong>Why do we use lightweight objects?</strong><br>
+            <em>Answer: Lighter objects deflect more for the same charge, making angle measurements more accurate.</em></li>
+        </ol>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-01-11 &copy; Copyright
+    </div>
+</body>
+</html>

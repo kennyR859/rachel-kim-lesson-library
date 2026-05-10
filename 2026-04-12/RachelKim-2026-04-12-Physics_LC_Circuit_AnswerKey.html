@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Answer Key: LC Circuits - Rachel Kim</title>
+    <script>
+    window.MathJax = {
+        tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+        startup: { ready: () => { MathJax.startup.defaultReady(); } }
+    };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        @page { size: letter; margin: 0.4in; }
+
+        body {
+            font-family: 'Times New Roman', Georgia, serif;
+            font-size: 10pt;
+            line-height: 1.4;
+            padding: 0.4in;
+            color: #222;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 14px;
+            border-bottom: 3px solid #c62828;
+            padding-bottom: 8px;
+        }
+        .school-name { font-size: 11pt; font-weight: bold; letter-spacing: 4px; color: #555; }
+        .answer-key-badge {
+            display: inline-block; border: 2px solid #c62828; color: #c62828;
+            padding: 2px 14px; border-radius: 4px; font-size: 10pt; font-weight: bold; margin: 4px 0;
+        }
+        h1 { font-size: 13pt; margin: 4px 0; }
+        .info { display: flex; justify-content: space-between; font-size: 9pt; margin-top: 4px; }
+
+        .part-header {
+            background: transparent;
+            border: 2px solid #c62828;
+            border-radius: 6px;
+            padding: 5px 10px;
+            margin: 14px 0 8px 0;
+            page-break-after: avoid;
+        }
+        .part-header h2 { font-size: 11pt; color: #c62828; margin: 0; }
+
+        .answer-block {
+            page-break-inside: avoid;
+            margin-bottom: 8px;
+            padding: 8px 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+        }
+
+        .problem-header {
+            font-weight: bold;
+            color: #c62828;
+            font-size: 10pt;
+            margin-bottom: 4px;
+        }
+
+        .problem-text {
+            background: #f5f5f5;
+            border-radius: 4px;
+            padding: 4px 8px;
+            font-size: 9pt;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        .concept-tag {
+            display: inline-block;
+            border: 1px solid #1565c0;
+            color: #1565c0;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 8pt;
+            margin: 2px 2px 4px 0;
+        }
+
+        .solution {
+            margin: 4px 0;
+        }
+        .solution-step {
+            margin: 3px 0;
+            padding-left: 8px;
+            border-left: 2px solid #ccc;
+            font-size: 10pt;
+        }
+
+        .final-answer {
+            background: #e8f5e9;
+            border: 1px solid #a5d6a7;
+            border-radius: 4px;
+            padding: 4px 10px;
+            font-weight: bold;
+            color: #2e7d32;
+            margin-top: 4px;
+            font-size: 10pt;
+        }
+
+        .page-break { page-break-before: always; }
+
+        .footer {
+            text-align: center; font-size: 8pt; color: #999;
+            margin-top: 16px; border-top: 1px solid #ddd; padding-top: 4px;
+        }
+
+        @media print {
+            body { padding: 0.3in; }
+            .final-answer { background: #e8f5e9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .problem-text { background: #f5f5f5 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .answer-block { page-break-inside: avoid; }
+            .part-header { page-break-after: avoid; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="answer-key-badge">ANSWER KEY</div>
+    <h1>LC Circuits: Electromagnetic Oscillations &amp; Energy Conservation</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Rachel Kim</span>
+        <span><strong>Grade:</strong> AP</span>
+        <span><strong>Date:</strong> 2026-04-12</span>
+    </div>
+</div>
+
+<!-- ===== PART A ===== -->
+<div class="part-header">
+    <h2>Part A: Conceptual Understanding</h2>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 1</div>
+    <div class="problem-text">Fully charged capacitor at t=0: when is current max? Where is energy? Charge on C?</div>
+    <span class="concept-tag">Energy Oscillation</span>
+    <span class="concept-tag">SHM Analogy</span>
+    <div class="solution">
+        <div class="solution-step">(a) \(q(t)=Q_0\cos(\omega t)\), so \(i=-Q_0\omega\sin(\omega t)\). Current is max when \(\sin(\omega t)=\pm 1\), i.e., \(\omega t = \pi/2\).</div>
+    </div>
+    <div class="final-answer">(a) \(t = T/4\) &nbsp; (b) ALL energy is in the inductor (\(\frac{1}{2}Li_{\max}^2\)) &nbsp; (c) \(q = 0\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 2</div>
+    <div class="problem-text">Why is L analogous to mass and C analogous to spring?</div>
+    <span class="concept-tag">Inertia</span>
+    <span class="concept-tag">Restoring Force</span>
+    <div class="solution">
+        <div class="solution-step"><strong>Inductor = Mass:</strong> An inductor resists changes in current (Lenz&rsquo;s Law: \(V_L = L\,di/dt\)), just as mass resists changes in velocity (Newton&rsquo;s 2nd Law: \(F = m\,dv/dt\)). Both provide <em>inertia</em>.</div>
+        <div class="solution-step"><strong>Capacitor = Spring:</strong> A capacitor provides a voltage proportional to charge (\(V = q/C\)), creating a "restoring" tendency to push charge back. Similarly, a spring provides a force proportional to displacement (\(F = -kx\)).</div>
+    </div>
+    <div class="final-answer">L opposes change in i (inertia), C provides restoring "force" proportional to q.</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 3</div>
+    <div class="problem-text">Does doubling C double the frequency?</div>
+    <span class="concept-tag">Frequency Formula</span>
+    <div class="solution">
+        <div class="solution-step">\(\omega = 1/\sqrt{LC}\). If \(C \to 2C\): \(\omega' = 1/\sqrt{L \cdot 2C} = \omega/\sqrt{2}\).</div>
+    </div>
+    <div class="final-answer">No. Doubling C <em>decreases</em> the frequency by a factor of \(\sqrt{2}\), not doubles it.</div>
+</div>
+
+<!-- ===== PART B ===== -->
+<div class="part-header page-break">
+    <h2>Part B: Differential Equation &amp; Solutions</h2>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 4</div>
+    <div class="problem-text">Derive the LC differential equation from KVL.</div>
+    <span class="concept-tag">Derivation</span>
+    <span class="concept-tag">KVL</span>
+    <div class="solution">
+        <div class="solution-step">KVL: \(V_L + V_C = 0\)</div>
+        <div class="solution-step">\(\displaystyle L\frac{di}{dt} + \frac{q}{C} = 0\)</div>
+        <div class="solution-step">Since \(i = dq/dt\), substitute: \(\displaystyle L\frac{d^2q}{dt^2} + \frac{q}{C} = 0\)</div>
+    </div>
+    <div class="final-answer">\(\displaystyle \frac{d^2q}{dt^2} + \frac{1}{LC}\,q = 0\) &mdash; SHM with \(\omega^2 = 1/(LC)\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 5</div>
+    <div class="problem-text">Verify \(q = Q_0\cos(\omega t)\) is a solution.</div>
+    <span class="concept-tag">Verification</span>
+    <div class="solution">
+        <div class="solution-step">\(dq/dt = -Q_0\omega\sin(\omega t)\)</div>
+        <div class="solution-step">\(d^2q/dt^2 = -Q_0\omega^2\cos(\omega t) = -\omega^2 q\)</div>
+        <div class="solution-step">Substituting: \(-\omega^2 q + q/(LC) = 0 \Rightarrow \omega^2 = 1/(LC)\) &check;</div>
+    </div>
+    <div class="final-answer">\(\omega = 1/\sqrt{LC}\). Verified by substitution.</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 6</div>
+    <div class="problem-text">\(L=50\) mH, \(C=20\) &mu;F, \(Q_0=100\) &mu;C. Find \(\omega, T, f, q(t), i(t), I_{\max}\).</div>
+    <span class="concept-tag">Calculation</span>
+    <span class="concept-tag">Full Solution</span>
+    <div class="solution">
+        <div class="solution-step">(a) \(\omega = 1/\sqrt{LC} = 1/\sqrt{(0.050)(20\times10^{-6})} = 1/\sqrt{10^{-6}} = 1000\) rad/s</div>
+        <div class="solution-step">(b) \(T = 2\pi/\omega = 2\pi/1000 = 6.28\times10^{-3}\) s = 6.28 ms; \(f = 1/T = 159\) Hz</div>
+        <div class="solution-step">(c) \(q(t) = (100\;\mu\text{C})\cos(1000t)\); \(i(t) = -(0.100\;\text{A})\sin(1000t)\)</div>
+        <div class="solution-step">(d) \(I_{\max} = Q_0\omega = (100\times10^{-6})(1000) = 0.100\) A</div>
+    </div>
+    <div class="final-answer">(a) \(\omega = 1000\) rad/s &nbsp; (b) \(T \approx 6.28\) ms, \(f \approx 159\) Hz &nbsp; (c) see above &nbsp; (d) \(I_{\max} = 0.100\) A</div>
+</div>
+
+<!-- ===== PART C ===== -->
+<div class="part-header page-break">
+    <h2>Part C: Energy Analysis</h2>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 7</div>
+    <div class="problem-text">\(L=50\) mH, \(C=20\) &mu;F, \(Q_0=100\) &mu;C. Total energy, energy at \(t=T/8\), equal sharing time.</div>
+    <span class="concept-tag">Energy Conservation</span>
+    <span class="concept-tag">Time Dependence</span>
+    <div class="solution">
+        <div class="solution-step">(a) \(U = Q_0^2/(2C) = (100\times10^{-6})^2/(2\times20\times10^{-6}) = 10^{-8}/(4\times10^{-5}) = 2.50\times10^{-4}\) J = 0.250 mJ</div>
+        <div class="solution-step">(b) At \(t = T/8\): \(\omega t = \pi/4\), so \(q = Q_0\cos(\pi/4) = Q_0/\sqrt{2}\).
+        <br>\(U_C = q^2/(2C) = Q_0^2/(4C) = U/2 = 0.125\) mJ; \(U_L = U - U_C = 0.125\) mJ</div>
+        <div class="solution-step">(c) Equal sharing when \(U_C = U_L = U/2\). From (b), this happens at \(\cos^2(\omega t) = 1/2\), i.e., \(\omega t = \pi/4\).</div>
+    </div>
+    <div class="final-answer">(a) \(U = 0.250\) mJ &nbsp; (b) \(U_C = U_L = 0.125\) mJ each &nbsp; (c) \(t = T/8 = \pi/(4\omega) \approx 0.785\) ms</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 8</div>
+    <div class="problem-text">\(L=0.2\) H, \(C=5.0\) &mu;F. At some instant \(i=0.3\) A, \(q=40\) &mu;C. Find \(U, Q_0, I_{\max}\).</div>
+    <span class="concept-tag">Energy Methods</span>
+    <div class="solution">
+        <div class="solution-step">(a) \(U = q^2/(2C) + \frac{1}{2}Li^2 = (40\times10^{-6})^2/(2\times5\times10^{-6}) + \frac{1}{2}(0.2)(0.3)^2\)</div>
+        <div class="solution-step">\(= 1.6\times10^{-4} + 9.0\times10^{-3} = 9.16\times10^{-3}\) J \(\approx 9.16\) mJ</div>
+        <div class="solution-step">(b) \(U = Q_0^2/(2C) \Rightarrow Q_0 = \sqrt{2CU} = \sqrt{2(5\times10^{-6})(9.16\times10^{-3})} = 3.03\times10^{-4}\) C = 303 &mu;C</div>
+        <div class="solution-step">(c) \(U = \frac{1}{2}LI_{\max}^2 \Rightarrow I_{\max} = \sqrt{2U/L} = \sqrt{2(9.16\times10^{-3})/0.2} = 0.303\) A</div>
+    </div>
+    <div class="final-answer">(a) \(U \approx 9.16\) mJ &nbsp; (b) \(Q_0 \approx 303\) &mu;C &nbsp; (c) \(I_{\max} \approx 0.303\) A</div>
+</div>
+
+<!-- ===== PART D ===== -->
+<div class="part-header page-break">
+    <h2>Part D: AP Free-Response Practice</h2>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 9</div>
+    <div class="problem-text">\(C=10\) &mu;F, \(V_0=12\) V, \(L=0.40\) H. Full analysis with graph sketches.</div>
+    <span class="concept-tag">AP FRQ</span>
+    <span class="concept-tag">Complete Analysis</span>
+    <div class="solution">
+        <div class="solution-step">(a) \(Q_0 = CV_0 = (10\times10^{-6})(12) = 1.20\times10^{-4}\) C = 120 &mu;C</div>
+        <div class="solution-step">\(U_0 = \frac{1}{2}CV_0^2 = \frac{1}{2}(10\times10^{-6})(144) = 7.20\times10^{-4}\) J = 0.720 mJ</div>
+        <div class="solution-step">(b) \(\omega = 1/\sqrt{LC} = 1/\sqrt{(0.40)(10\times10^{-6})} = 1/\sqrt{4\times10^{-6}} = 500\) rad/s</div>
+        <div class="solution-step">\(f = \omega/(2\pi) = 500/(2\pi) \approx 79.6\) Hz; \(T = 1/f \approx 12.6\) ms</div>
+        <div class="solution-step">(c) \(q(t) = (120\;\mu\text{C})\cos(500t)\)</div>
+        <div class="solution-step">\(i(t) = -(0.060\;\text{A})\sin(500t)\) &nbsp; [since \(I_{\max} = Q_0\omega = 0.060\) A]</div>
+        <div class="solution-step">\(V_C(t) = q/C = 12\cos(500t)\) V</div>
+        <div class="solution-step">(d) Graph features: \(q(t)\) is cosine starting at \(Q_0\); \(i(t)\) is negative sine; \(U_C\) and \(U_L\) are both \(\cos^2\) and \(\sin^2\) curves oscillating at \(2\omega\), always summing to \(U_0\).</div>
+    </div>
+    <div class="final-answer">
+        \(Q_0 = 120\) &mu;C, \(U_0 = 0.720\) mJ, \(f \approx 79.6\) Hz, \(I_{\max} = 60\) mA<br>
+        Energy curves oscillate at \(2\omega\) (double frequency), always \(U_C + U_L = U_0\).
+    </div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 10 (Challenge)</div>
+    <div class="problem-text">Derive \(I_{\max}\) from energy conservation; effect of changing L and C.</div>
+    <span class="concept-tag">Energy Proof</span>
+    <span class="concept-tag">Proportional Reasoning</span>
+    <div class="solution">
+        <div class="solution-step">(a) At \(t=0\): all energy in C: \(U = Q_0^2/(2C)\). At max current: all energy in L: \(U = \frac{1}{2}LI_{\max}^2\).</div>
+        <div class="solution-step">\(Q_0^2/(2C) = \frac{1}{2}LI_{\max}^2 \Rightarrow I_{\max}^2 = Q_0^2/(LC) \Rightarrow I_{\max} = Q_0/\sqrt{LC}\) &check;</div>
+        <div class="solution-step">(b) \(L' = 4L\), \(C' = C/2\): \(I'_{\max} = Q_0/\sqrt{4L \cdot C/2} = Q_0/\sqrt{2LC} = I_{\max}/\sqrt{2}\)</div>
+        <div class="solution-step">(c) \(T' = 2\pi\sqrt{L'C'} = 2\pi\sqrt{4L\cdot C/2} = 2\pi\sqrt{2LC} = \sqrt{2}\,T\)</div>
+    </div>
+    <div class="final-answer">
+        (a) Proven via energy conservation &nbsp;
+        (b) \(I_{\max}\) decreases by factor of \(\sqrt{2}\) &nbsp;
+        (c) Period increases by factor of \(\sqrt{2}\)
+    </div>
+</div>
+
+<div class="footer">
+    Created by Newton School 2026-04-12 &copy; Copyright
+</div>
+
+</body>
+</html>

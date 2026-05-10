@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Harmonic Motion Notes</title>
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            font-size: 11pt;
+            line-height: 1.5;
+            padding: 0.5in;
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: white;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+        }
+        .school-name {
+            font-size: 24pt;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #1a1a2e;
+        }
+        .subject-tag {
+            display: inline-block;
+            border: 2px solid #1565c0;
+            color: #1565c0;
+            padding: 3px 15px;
+            font-weight: bold;
+            margin: 8px 0;
+            font-size: 10pt;
+        }
+        h1 {
+            font-size: 14pt;
+            margin: 10px 0;
+            color: #333;
+        }
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 10px;
+            font-size: 11pt;
+        }
+        .standard {
+            margin-top: 8px;
+            font-size: 9pt;
+            color: #555;
+            text-align: left;
+            max-width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .section-header {
+            background: transparent;
+            border: 2px solid #1565c0;
+            padding: 8px 15px;
+            margin: 20px 0 15px 0;
+            font-weight: bold;
+            font-size: 12pt;
+            color: #1565c0;
+        }
+        .concept-box {
+            border: 1px solid #333;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .concept-title {
+            font-weight: bold;
+            color: #1565c0;
+            margin-bottom: 10px;
+            font-size: 11pt;
+        }
+        .formula-box {
+            background: transparent;
+            border: 2px solid #1565c0;
+            padding: 12px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .example {
+            border: 2px solid #2e7d32;
+            padding: 15px;
+            margin: 20px 0;
+            page-break-inside: avoid;
+        }
+        .example-title {
+            font-weight: bold;
+            color: #2e7d32;
+            margin-bottom: 10px;
+            font-size: 11pt;
+        }
+        .example-problem {
+            margin-bottom: 15px;
+        }
+        .example-solution {
+            background: transparent;
+            border-left: 3px solid #2e7d32;
+            padding-left: 15px;
+            margin-top: 10px;
+        }
+        .example-solution p {
+            margin: 8px 0;
+        }
+        .problem {
+            margin: 15px 0;
+            padding: 12px;
+            border: 1px solid #ddd;
+            page-break-inside: avoid;
+        }
+        .problem-number {
+            font-weight: bold;
+            color: #1565c0;
+        }
+        .choices {
+            margin: 10px 0 0 20px;
+        }
+        .choice {
+            margin: 5px 0;
+        }
+        .answer {
+            margin-top: 10px;
+            padding: 8px;
+            border-left: 3px solid #2e7d32;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 9pt;
+            color: #666;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        @media print {
+            body { padding: 0.4in; }
+            .page-break { page-break-before: always; }
+            .problem, .example { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="school-name">NEWTON SCHOOL</div>
+        <div class="subject-tag">PHYSICS NOTES</div>
+        <h1>Simple Harmonic Motion: Springs, Inclines, Energy & Period Analysis</h1>
+        <div class="info">
+            <span><strong>Student:</strong> Rachel Kim</span>
+            <span><strong>Date:</strong> 2026-01-04</span>
+        </div>
+        <div class="standard">
+            <strong>Standard:</strong> AP Physics C: Mechanics &ndash; Unit 6: Oscillations. Analyze simple harmonic motion in spring-mass systems, determine angular frequency, period, and energy relationships.
+        </div>
+    </div>
+
+    <!-- Key Concepts Section -->
+    <div class="section-header">Key Concepts</div>
+
+    <div class="concept-box">
+        <div class="concept-title">1. Simple Harmonic Motion (SHM) Fundamentals</div>
+        <p>SHM occurs when the restoring force is proportional to displacement: \(F = -kx\)</p>
+        <div class="formula-box">
+            <strong>Angular Frequency:</strong> \(\omega = \sqrt{\frac{k}{m}}\)<br><br>
+            <strong>Period:</strong> \(T = 2\pi\sqrt{\frac{m}{k}}\)<br><br>
+            <strong>Position:</strong> \(x(t) = A\cos(\omega t + \phi)\)<br><br>
+            <strong>Velocity:</strong> \(v(t) = -A\omega\sin(\omega t + \phi)\)
+        </div>
+    </div>
+
+    <div class="concept-box">
+        <div class="concept-title">2. SHM on an Inclined Plane</div>
+        <p>For a mass on a frictionless incline with a spring:</p>
+        <ul style="margin-left: 20px; margin-top: 10px;">
+            <li>The equilibrium position shifts due to gravity component \(mg\sin\theta\)</li>
+            <li>The <strong>angular frequency is unchanged</strong>: \(\omega = \sqrt{k/m}\)</li>
+            <li>Angular frequency depends only on \(k\) and \(m\), NOT on \(\theta\) or \(g\)</li>
+        </ul>
+        <div class="formula-box">
+            \(\omega = \sqrt{\frac{k}{m}}\) (independent of incline angle and gravity)
+        </div>
+    </div>
+
+    <div class="concept-box">
+        <div class="concept-title">3. Energy in SHM</div>
+        <p>Total mechanical energy is conserved in ideal SHM:</p>
+        <div class="formula-box">
+            <strong>Total Energy:</strong> \(E = \frac{1}{2}kA^2 = \frac{1}{2}mv_{max}^2\)<br><br>
+            <strong>At any position:</strong> \(E = \frac{1}{2}kx^2 + \frac{1}{2}mv^2\)<br><br>
+            <strong>At equilibrium:</strong> KE = max, PE = 0<br>
+            <strong>At turning points:</strong> KE = 0, PE = max
+        </div>
+    </div>
+
+    <div class="concept-box">
+        <div class="concept-title">4. Velocity and Speed Relationships</div>
+        <p>Speed as a function of position:</p>
+        <div class="formula-box">
+            \(v = \pm\omega\sqrt{A^2 - x^2}\) or \(v = \pm v_{max}\sqrt{1 - \frac{x^2}{A^2}}\)
+        </div>
+        <p style="margin-top: 10px;">A mass returns to the same speed at symmetric positions about equilibrium.</p>
+    </div>
+
+    <!-- Worked Examples Section -->
+    <div class="section-header page-break">Worked Examples</div>
+
+    <div class="example">
+        <div class="example-title">Example 1: Spring on Inclined Plane</div>
+        <div class="example-problem">
+            A 2.0 kg mass is attached to a spring (k = 200 N/m) on a frictionless incline of angle 30°. What is the angular frequency of oscillation?
+        </div>
+        <div class="example-solution">
+            <strong>Solution:</strong>
+            <p><strong>Step 1:</strong> Identify what affects angular frequency in SHM.</p>
+            <p>For a spring-mass system: \(\omega = \sqrt{\frac{k}{m}}\)</p>
+            <p><strong>Step 2:</strong> Note that the incline angle does NOT affect \(\omega\).</p>
+            <p>The angle only shifts the equilibrium position, not the frequency.</p>
+            <p><strong>Step 3:</strong> Calculate:</p>
+            <p>\[\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{200}{2.0}} = \sqrt{100} = 10 \text{ rad/s}\]</p>
+            <p><strong>Answer:</strong> \(\omega = 10\) rad/s (independent of the 30° angle)</p>
+        </div>
+    </div>
+
+    <div class="example">
+        <div class="example-title">Example 2: Time to Return to Same Speed</div>
+        <div class="example-problem">
+            A mass on a horizontal spring is at rest at equilibrium. At \(t = 0\), it's given a sharp blow causing it to move right with speed \(v_0\). When will the mass next have this same speed?
+        </div>
+        <div class="example-solution">
+            <strong>Solution:</strong>
+            <p><strong>Step 1:</strong> Understand the motion after the blow.</p>
+            <p>At \(t = 0\): \(x = 0\), \(v = v_0\) (moving right, maximum speed)</p>
+            <p><strong>Step 2:</strong> Track the motion through one cycle.</p>
+            <ul style="margin-left: 20px;">
+                <li>\(t = 0\): At equilibrium, speed = \(v_0\) (moving right)</li>
+                <li>\(t = T/4\): At right extreme, speed = 0</li>
+                <li>\(t = T/2\): At equilibrium, speed = \(v_0\) (moving left) ✓</li>
+            </ul>
+            <p><strong>Step 3:</strong> Express in terms of \(\omega\).</p>
+            <p>Since \(T = \frac{2\pi}{\omega}\), we have \(t = \frac{T}{2} = \frac{\pi}{\omega}\)</p>
+            <p>Also, \(\omega = \sqrt{k/m}\), so:</p>
+            <p>\[t = \frac{\pi}{\omega} = \pi\sqrt{\frac{m}{k}}\]</p>
+            <p><strong>Answer:</strong> \(t = \pi\sqrt{m/k}\) (half a period later)</p>
+        </div>
+    </div>
+
+    <!-- Practice Problems Section -->
+    <div class="section-header page-break">Practice Problems (10 Questions)</div>
+
+    <div class="problem">
+        <div class="problem-number">1.</div>
+        <p>A mass attached to a spring undergoes SHM on a frictionless inclined plane. The angular frequency of the motion depends on which of the following?</p>
+        <p style="margin: 10px 0;">I. the spring constant \(k\)<br>
+        II. the mass \(m\)<br>
+        III. the angle of elevation \(\theta\)<br>
+        IV. the acceleration due to gravity \(g\)</p>
+        <div class="choices">
+            <div class="choice">(A) I only</div>
+            <div class="choice">(B) I and II only</div>
+            <div class="choice">(C) I, II, and III only</div>
+            <div class="choice">(D) I, II, IV only</div>
+            <div class="choice">(E) I, II, III, and IV</div>
+        </div>
+        <div class="answer">Answer: (B) &ndash; \(\omega = \sqrt{k/m}\) depends only on \(k\) and \(m\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">2.</div>
+        <p>A mass \(m\) rests on a horizontal frictionless surface attached to a spring of constant \(k\). At \(t = 0\), the mass is given a sharp blow, causing it to move right with speed \(v\). When is the next time the mass has this speed?</p>
+        <div class="choices">
+            <div class="choice">(A) \(t = (1/4\pi)\sqrt{m/k}\)</div>
+            <div class="choice">(B) \(t = (1/2\pi)\sqrt{m/k}\)</div>
+            <div class="choice">(C) \(t = (1/4)\pi\sqrt{m/k}\)</div>
+            <div class="choice">(D) \(t = \pi\sqrt{m/k}\)</div>
+            <div class="choice">(E) \(t = 2\pi\sqrt{m/k}\)</div>
+        </div>
+        <div class="answer">Answer: (D) &ndash; Half period: \(T/2 = \pi\sqrt{m/k}\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">3.</div>
+        <p>For a system undergoing SHM, which statement about energy is true? (Assume zero potential energy at equilibrium.)</p>
+        <div class="choices">
+            <div class="choice">(A) The kinetic energy is maximized at the turning points</div>
+            <div class="choice">(B) The potential energy is maximized at the equilibrium points</div>
+            <div class="choice">(C) The work done by the restoring force equals the change in potential energy</div>
+            <div class="choice">(D) The kinetic energy equals the potential energy four times during each period</div>
+            <div class="choice">(E) None of the above</div>
+        </div>
+        <div class="answer">Answer: (D) &ndash; KE = PE at \(x = \pm A/\sqrt{2}\), occurring 4 times per cycle</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">4.</div>
+        <p>A block oscillates on a spring with amplitude \(A\). If the spring constant is doubled and the amplitude is halved, what happens to the maximum speed?</p>
+        <div class="choices">
+            <div class="choice">(A) It is halved</div>
+            <div class="choice">(B) It stays the same</div>
+            <div class="choice">(C) It is multiplied by \(\sqrt{2}/2\)</div>
+            <div class="choice">(D) It is doubled</div>
+            <div class="choice">(E) It is multiplied by \(\sqrt{2}\)</div>
+        </div>
+        <div class="answer">Answer: (C) &ndash; \(v_{max} = A\omega = A\sqrt{k/m}\). New: \((A/2)\sqrt{2k/m} = (A/2)(\sqrt{2})\sqrt{k/m} = \frac{\sqrt{2}}{2}v_{max}\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">5.</div>
+        <p>A 0.5 kg mass oscillates on a spring with \(k = 50\) N/m and amplitude 0.2 m. What is the total mechanical energy of the system?</p>
+        <div class="choices">
+            <div class="choice">(A) 0.5 J</div>
+            <div class="choice">(B) 1.0 J</div>
+            <div class="choice">(C) 2.0 J</div>
+            <div class="choice">(D) 5.0 J</div>
+            <div class="choice">(E) 10.0 J</div>
+        </div>
+        <div class="answer">Answer: (B) &ndash; \(E = \frac{1}{2}kA^2 = \frac{1}{2}(50)(0.2)^2 = 1.0\) J</div>
+    </div>
+
+    <div class="problem page-break">
+        <div class="problem-number">6.</div>
+        <p>At what displacement from equilibrium does a mass in SHM have kinetic energy equal to its potential energy?</p>
+        <div class="choices">
+            <div class="choice">(A) \(x = A/4\)</div>
+            <div class="choice">(B) \(x = A/2\)</div>
+            <div class="choice">(C) \(x = A/\sqrt{2}\)</div>
+            <div class="choice">(D) \(x = A\sqrt{2}\)</div>
+            <div class="choice">(E) \(x = 0\)</div>
+        </div>
+        <div class="answer">Answer: (C) &ndash; When KE = PE, each = \(E/2\), so \(\frac{1}{2}kx^2 = \frac{1}{4}kA^2\), giving \(x = A/\sqrt{2}\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">7.</div>
+        <p>A vertical spring stretches 0.1 m when a 2 kg mass is hung from it. What is the period of oscillation when the mass is pulled down and released?</p>
+        <div class="choices">
+            <div class="choice">(A) \(\pi/5\) s</div>
+            <div class="choice">(B) \(\pi/\sqrt{5}\) s</div>
+            <div class="choice">(C) \(2\pi/5\) s</div>
+            <div class="choice">(D) \(\sqrt{5}\pi/5\) s</div>
+            <div class="choice">(E) \(2\pi\sqrt{5}/5\) s</div>
+        </div>
+        <div class="answer">Answer: (A) &ndash; \(k = mg/\Delta x = (2)(10)/(0.1) = 200\) N/m. \(T = 2\pi\sqrt{m/k} = 2\pi\sqrt{2/200} = 2\pi/10 = \pi/5\) s</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">8.</div>
+        <p>A mass on a spring has period \(T\). If the mass is doubled and the spring constant is halved, what is the new period?</p>
+        <div class="choices">
+            <div class="choice">(A) \(T/2\)</div>
+            <div class="choice">(B) \(T\)</div>
+            <div class="choice">(C) \(\sqrt{2}T\)</div>
+            <div class="choice">(D) \(2T\)</div>
+            <div class="choice">(E) \(4T\)</div>
+        </div>
+        <div class="answer">Answer: (D) &ndash; \(T' = 2\pi\sqrt{2m/(k/2)} = 2\pi\sqrt{4m/k} = 2 \cdot 2\pi\sqrt{m/k} = 2T\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">9.</div>
+        <p>In SHM, when the displacement is half the amplitude, what fraction of the total energy is kinetic?</p>
+        <div class="choices">
+            <div class="choice">(A) 1/4</div>
+            <div class="choice">(B) 1/2</div>
+            <div class="choice">(C) 3/4</div>
+            <div class="choice">(D) 1/3</div>
+            <div class="choice">(E) 2/3</div>
+        </div>
+        <div class="answer">Answer: (C) &ndash; PE = \(\frac{1}{2}k(A/2)^2 = \frac{1}{4} \cdot \frac{1}{2}kA^2 = E/4\). So KE = \(E - E/4 = 3E/4\)</div>
+    </div>
+
+    <div class="problem">
+        <div class="problem-number">10.</div>
+        <p>Two springs with constants \(k_1\) and \(k_2\) are connected in parallel to a mass \(m\). What is the angular frequency of oscillation?</p>
+        <div class="choices">
+            <div class="choice">(A) \(\sqrt{k_1 k_2/m}\)</div>
+            <div class="choice">(B) \(\sqrt{(k_1 + k_2)/m}\)</div>
+            <div class="choice">(C) \(\sqrt{k_1 k_2/(k_1 + k_2)m}\)</div>
+            <div class="choice">(D) \(\sqrt{m/(k_1 + k_2)}\)</div>
+            <div class="choice">(E) \(\sqrt{(k_1 - k_2)/m}\)</div>
+        </div>
+        <div class="answer">Answer: (B) &ndash; Parallel springs: \(k_{eff} = k_1 + k_2\), so \(\omega = \sqrt{(k_1 + k_2)/m}\)</div>
+    </div>
+
+    <div class="footer">
+        Created by Newton School 2026-01-04 &copy; Copyright<br>
+        <em>Physics Notes &ndash; Simple Harmonic Motion</em>
+    </div>
+</body>
+</html>
